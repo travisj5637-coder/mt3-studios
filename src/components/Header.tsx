@@ -30,13 +30,15 @@ export default function Header() {
   }, []);
 
   return (
-    <header
-      className={cn(
-        "fixed inset-x-0 top-0 z-50 transition-all duration-300",
-        scrolled ? "glass-panel border-b border-border/60 shadow-lg shadow-black/20" : "bg-transparent",
-      )}
-    >
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
+    <header className="fixed inset-x-0 top-0 z-50">
+      <div
+        className={cn(
+          "mx-auto flex max-w-6xl items-center justify-between px-4 py-3 transition-all duration-300 sm:px-6",
+          scrolled
+            ? "glass-surface mt-3 rounded-full border border-border/40 shadow-lg shadow-black/20"
+            : "bg-transparent",
+        )}
+      >
         <a href="#top" className="group">
           <Logo size="md" className="transition-transform duration-300 group-hover:scale-[1.03]" />
         </a>
@@ -86,7 +88,7 @@ export default function Header() {
       </div>
 
       {open && (
-        <div className="glass-panel border-t border-border/60 lg:hidden">
+        <div className="glass-surface mx-4 mt-2 rounded-[2rem] border border-border/40 lg:hidden">
           <nav className="mx-auto flex max-w-6xl flex-col gap-1 px-4 py-4">
             {LINKS.map((link) => (
               <a
