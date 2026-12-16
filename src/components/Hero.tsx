@@ -89,7 +89,7 @@ export default function Hero() {
             {t("hero.tagline")}
           </div>
           <div className="mt-4 flex justify-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-foreground sm:text-sm">
+            <span className="glass-chip inline-flex items-center gap-2 rounded-full border border-white/50 px-4 py-1.5 text-xs font-semibold tracking-wide text-foreground sm:text-sm">
               <Sparkles className="h-3.5 w-3.5" />
               {t("hero.catalyst")}
             </span>

@@ -80,6 +80,20 @@
     background: hsl(220 8% 22%);
   }
 
+  /* Solid frosted-glass pill: translucent fill + inner highlight + depth shadow */
+  .glass-chip {
+    background: linear-gradient(
+      180deg,
+      hsl(0 0% 100% / 0.55) 0%,
+      hsl(0 0% 100% / 0.25) 100%
+    );
+    backdrop-filter: blur(14px) saturate(1.2);
+    -webkit-backdrop-filter: blur(14px) saturate(1.2);
+    box-shadow:
+      inset 0 1px 0 hsl(0 0% 100% / 0.6),
+      0 8px 24px -8px hsl(220 10% 12% / 0.35);
+  }
+
 
   /* --- Site atmosphere --- */
 
