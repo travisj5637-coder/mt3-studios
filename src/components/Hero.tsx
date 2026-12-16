@@ -138,6 +138,15 @@ export default function Hero() {
             </a>
           </div>
 
+          {/* single social-proof line */}
+          <div className="mt-10 flex justify-center">
+            <div className="glass-chip inline-flex items-center gap-2.5 rounded-full px-5 py-2.5">
+              <span className="font-display text-lg font-bold text-gradient-cool">5+</span>
+              <span className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+                {t("hero.stat.platforms")}
+              </span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
