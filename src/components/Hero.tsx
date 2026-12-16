@@ -8,40 +8,59 @@ const STATS = [
   { value: "5+", key: "hero.stat.platforms" },
 ];
 
-/** Sound wave that surges in the center and flatlines on both sides */
-function FlatlineWave() {
-  const bars: number[] = [];
-  for (let i = 0; i < 72; i++) {
-    const x = (i - 36) / 36; // -1..1
-    const surge = Math.exp(-x * x * 8); // gaussian bump around center
-    bars.push(4 + surge * 88);
+/** Builds a smooth path of thin oscillating waveforms, amplitude 0 at both edges. */
+function wavePath(W: number, steps: number, mid: number, freq: number, phase: number, amp: number) {
+  let d = "";
+  for (let i = 0; i <= steps; i++) {
+    const x = (i / steps) * 2 - 1; // -1..1
+    const env = Math.exp(-x * x * 5); // taper to zero at the edges
+    const y = mid + Math.sin((i / steps) * Math.PI * 2 * freq + phase) * env * amp;
+    d += `${i === 0 ? "M" : "L"}${((i / steps) * W).toFixed(1)},${y.toFixed(1)} `;
   }
+  return d;
+}
+
+/** Thin, glowing line-art sound wave backdrop: oscillating waveforms that taper into a sharp flatline on both edges. */
+function FlatlineWave() {
+  const W = 1200;
+  const mid = 90;
+  const steps = 240;
+  const pathFor = (freq: number, phase: number, amp: number) =>
+    wavePath(W, steps, mid, freq, phase, amp);
+
   return (
-    <div className="pointer-events-none absolute inset-x-0 top-1/2 -translate-y-1/2 px-2 sm:px-8">
-      <svg viewBox="0 0 720 120" className="h-32 w-full sm:h-44" preserveAspectRatio="none" aria-hidden="true">
+    <div className="pointer-events-none absolute inset-x-0 top-1/2 -translate-y-1/2">
+      <svg
+        viewBox={`0 0 ${W} 180`}
+        className="h-40 w-full sm:h-56"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
         <defs>
-          <linearGradient id="waveGrad" x1="0" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#22d3ee" stopOpacity="0" />
-            <stop offset="30%" stopColor="#22d3ee" />
-            <stop offset="50%" stopColor="#34d399" />
-            <stop offset="70%" stopColor="#f472b6" />
-            <stop offset="100%" stopColor="#f472b6" stopOpacity="0" />
+          <linearGradient id="waveCyan" x1="0" y1="0" x2={W} y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#22d3ee" stopOpacity="0.9" />
+            <stop offset="45%" stopColor="#22d3ee" stopOpacity="1" />
+            <stop offset="70%" stopColor="#f472b6" stopOpacity="0.9" />
+            <stop offset="100%" stopColor="#f472b6" stopOpacity="0.9" />
           </linearGradient>
+          <filter id="waveGlow" x="-20%" y="-50%" width="140%" height="200%">
+            <feGaussianBlur stdDeviation="4" result="blur" />
+            <feMerge>
+              <feMergeNode in="blur" />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
         </defs>
-        {bars.map((h, i) => (
-          <rect
-            key={i}
-            x={i * 10 + 2}
-            y={60 - h / 2}
-            width="6"
-            height={h}
-            rx="3"
-            fill="url(#waveGrad)"
-            opacity="0.85"
-          />
-        ))}
-        {/* flatline baseline */}
-        <line x1="0" y1="60" x2="720" y2="60" stroke="url(#waveGrad)" strokeWidth="1" opacity="0.35" />
+
+        {/* sharp flat glowing centerline on the edges */}
+        <line x1="0" y1={mid} x2={W} y2={mid} stroke="url(#waveCyan)" strokeWidth="1.5" opacity="0.5" filter="url(#waveGlow)" />
+
+        {/* layered thin oscillating waveforms, each tapering to the flatline */}
+        <path d={pathFor(11, 0, 62)} stroke="url(#waveCyan)" strokeWidth="1.75" fill="none" opacity="0.95" filter="url(#waveGlow)" />
+        <path d={pathFor(11, Math.PI / 2, 48)} stroke="#22d3ee" strokeWidth="1.25" fill="none" opacity="0.55" />
+        <path d={pathFor(22, 1.2, 34)} stroke="#38bdf8" strokeWidth="1" fill="none" opacity="0.45" />
+        <path d={pathFor(5.5, 0.6, 70)} stroke="#f472b6" strokeWidth="1" fill="none" opacity="0.3" />
+        <path d={pathFor(22, 2.4, 22)} stroke="#34d399" strokeWidth="0.75" fill="none" opacity="0.3" />
       </svg>
     </div>
   );
