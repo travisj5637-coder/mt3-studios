@@ -20,8 +20,8 @@ export default function Index() {
         <Header />
         <main>
           <Hero />
-          <Showcase />
           <NewRelease />
+          <Showcase />
           <Artists />
           <MusicSection />
           <TheBeginning />
