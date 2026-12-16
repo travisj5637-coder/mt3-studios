@@ -29,4 +29,46 @@ Amor de verdad
 Tu y yo por siempre
 
 En la felicidad`,
+  "You Make Me Vulnerable": `I built up my walls through all those cold seasons
+Gave him my heart, yet he left me in chains
+Then you came along with the warmth in your eyes
+And showed me how it feels to finally be alive
+
+Cause you make me vulnerable, standing in the light
+Trading every armor plate for a softer night
+It's hard for me to love you when I've got these trust issues
+I'm still learning how to breathe without the old bruises
+And we ain't even anything—you're just the person that I like
+You make me vulnerable—and I'm letting it show
+
+You said hi to me back in October
+And my whole world shifted before it was over
+Now when you're around me, I feel safe to open up
+You got the key to my heart, holding onto my trust
+
+Cause you make me vulnerable, standing in the light
+Trading every armor plate for a softer night
+It's hard for me to love you when I've got these trust issues
+I'm still learning how to breathe without the old bruises
+And we ain't even anything—you're just the person that I like
+You make me vulnerable—and I'm letting it show
+
+You scare me 'cause of how much I care
+Afraid you'll shatter what's already broken there
+Past loves abused me and took advantage of me
+So trusting a soul is tough for me
+I'm trying to be the better person that we both need
+Even when I'm scared to bleed
+
+Cause you make me vulnerable, standing in the light
+Trading every armor plate for a softer night
+It's hard for me to love you when I've got these trust issues
+I'm still learning how to breathe without the old bruises
+And we ain't even anything—you're just the person that I like
+You make me vulnerable—and I'm letting it show
+
+Yeah, a thousand disguises fell down at your feet
+Back in October when you said hi to me
+Not even anything yet—you're just the person that I like
+You make me vulnerable… and I'm trusting you`,
 };
