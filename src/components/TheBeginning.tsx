@@ -7,7 +7,7 @@ const EMBED_SOURCES = [
   "https://assets.pinterest.com/ext/embed.html?id=604537950029641859",
 ];
 
-const VIDEO_IDS = ["Qom9FhzXxTQ", "xJJ7aVJbBdM", "UxE9NLIV8xQ", "MK1rehUHyKs"];
+const VIDEO_IDS = ["Qom9FhzXxTQ", "xJJ7aVJbBdM", "UxE9NLIV8xQ", "MK1rehUHyKs", "BLFgrdAIKSs"];
 
 export default function TheBeginning() {
   const { t } = useLanguage();
