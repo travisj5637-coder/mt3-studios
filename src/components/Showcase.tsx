@@ -3,8 +3,8 @@ import { ArrowUpRight, ImageIcon, Music, Film } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import SectionHeading from "./SectionHeading";
 import imagery1 from "@/assets/imagery-1.png";
-import imagery2 from "@/assets/imagery-2.jpg";
-import imagery3 from "@/assets/imagery-3.jpg";
+import imagery2 from "@/assets/imagery-2.png";
+import imagery3 from "@/assets/imagery-3.png";
 import { cn } from "@/lib/utils";
 
 const IMAGERY_ARTS = [imagery1, imagery2, imagery3];
@@ -35,37 +35,19 @@ const CARD_CLASSES: Record<
   },
 };
 
-/* Decorative generative-art visuals, drawn in SVG so they always load */
 function ImageryArt() {
+  const images = [imagery1, imagery2, imagery3];
   return (
-    <svg viewBox="0 0 400 260" className="h-full w-full" aria-hidden="true">
-      <defs>
-        <linearGradient id="imgSky" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor="#164e63" stopOpacity="0.9" />
-          <stop offset="60%" stopColor="#701a3d" stopOpacity="0.55" />
-          <stop offset="100%" stopColor="#f472b6" stopOpacity="0.3" />
-        </linearGradient>
-        <radialGradient id="imgAurora" cx="70%" cy="20%" r="60%">
-          <stop offset="0%" stopColor="#22d3ee" stopOpacity="0.35" />
-          <stop offset="100%" stopColor="#22d3ee" stopOpacity="0" />
-        </radialGradient>
-      </defs>
-      <rect width="400" height="260" fill="url(#imgSky)" />
-      <rect width="400" height="260" fill="url(#imgAurora)" />
-      {/* stars */}
-      <circle cx="60" cy="40" r="1.5" fill="#e2e8f0" opacity="0.8" />
-      <circle cx="150" cy="26" r="1" fill="#e2e8f0" opacity="0.6" />
-      <circle cx="250" cy="52" r="1.5" fill="#e2e8f0" opacity="0.7" />
-      <circle cx="356" cy="34" r="1" fill="#e2e8f0" opacity="0.6" />
-      {/* aurora ribbons */}
-      <path d="M0 70 C 100 40, 200 90, 400 50" stroke="#22d3ee" strokeWidth="2" fill="none" opacity="0.5" />
-      <path d="M0 90 C 120 60, 240 110, 400 74" stroke="#34d399" strokeWidth="1.5" fill="none" opacity="0.4" />
-      {/* layered mountains */}
-      <path d="M0 200 L80 110 L140 170 L220 90 L300 180 L400 120 V260 H0 Z" fill="#1e293b" />
-      <path d="M0 230 L110 160 L200 210 L310 150 L400 200 V260 H0 Z" fill="#0f172a" />
-      <circle cx="320" cy="60" r="24" fill="#22d3ee" opacity="0.85" />
-      <circle cx="320" cy="60" r="42" fill="#22d3ee" opacity="0.12" />
-    </svg>
+    <div className="grid h-full w-full grid-cols-3 gap-px bg-border/40">
+      {images.map((src, i) => (
+        <img
+          key={src}
+          src={src}
+          alt=""
+          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+        />
+      ))}
+    </div>
   );
 }
 
