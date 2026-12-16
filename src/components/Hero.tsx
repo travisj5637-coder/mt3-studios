@@ -1,4 +1,4 @@
-import { ArrowRight, Play, Users, Link2 } from "lucide-react";
+import { ArrowRight, Play, Users, Link2, Sparkles } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 
 const STATS = [
@@ -94,8 +94,11 @@ export default function Hero() {
           <div className="mt-2 text-sm font-medium tracking-[0.25em] text-white/90 sm:text-base">
             {t("hero.tagline")}
           </div>
-          <div className="mt-2 text-sm font-medium tracking-normal text-primary sm:text-base">
-            {t("hero.catalyst")}
+          <div className="mt-4 flex justify-center">
+            <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-primary backdrop-blur sm:text-sm">
+              <Sparkles className="h-3.5 w-3.5" />
+              {t("hero.catalyst")}
+            </span>
           </div>
 
           {/* artist names over the wave */}
