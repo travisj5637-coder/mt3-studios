@@ -57,7 +57,7 @@ const SOCIALS: Social[] = [
   },
   {
     name: "YouTube",
-    href: "https://www.youtube.com/@MT3Studios",
+    href: "https://www.youtube.com/@MT3-Studio",
     icon: FaYoutube,
     hover: "hover:text-[#FF0000] hover:border-[#FF0000]/50",
   },
