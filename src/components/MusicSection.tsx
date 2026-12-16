@@ -198,7 +198,7 @@ export default function MusicSection() {
 
             <div className="relative flex-1 overflow-hidden rounded-[2rem] border border-primary/20 bg-gradient-to-br from-primary/10 via-card to-pinky/10 p-6">
               <ButterflyMark className="absolute -right-6 -top-6 h-32 w-32 opacity-10" />
-              <div className="font-display text-2xl font-bold">
+              <div className="font-display text-3xl font-bold sm:text-4xl">
                 Milo <span className="text-gradient-cool">Yasumiko</span>
               </div>
               <div className="mt-1 text-sm text-muted-foreground">
