@@ -1,3 +1,4 @@
+import { Link2 } from "lucide-react";
 import {
   FaSpotify,
   FaApple,
@@ -8,7 +9,6 @@ import {
   FaTiktok,
   FaInstagram,
   FaFacebook,
-  FaLinktree,
 } from "react-icons/fa6";
 
 type Social = {
@@ -22,7 +22,7 @@ const SOCIALS: Social[] = [
   {
     name: "Linktree",
     href: "https://linktr.ee/MT3Studios",
-    icon: FaLinktree,
+    icon: Link2,
     hover: "hover:text-[#39E09B] hover:border-[#39E09B]/50",
   },
   {
