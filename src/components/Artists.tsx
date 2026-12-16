@@ -31,7 +31,7 @@ export default function Artists() {
       ),
     },
     {
-      name: "Slash",
+      name: "Slash Yasumiko",
       role: t("artists.slash.role"),
       desc: t("artists.slash.desc"),
       href: "https://linktr.ee/MT3Studios",
