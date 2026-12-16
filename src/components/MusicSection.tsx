@@ -3,13 +3,19 @@ import { useLanguage } from "@/i18n/LanguageContext";
 import SectionHeading from "./SectionHeading";
 import ButterflyMark from "./ButterflyMark";
 import coverTuDulceVaivenReimagined from "@/assets/cover-tu-dulce-vaiven-reimagined.jpg";
+import coverTuDulceVaiven from "@/assets/cover-tu-dulce-vaiven.jpg";
 import coverSweetSway from "@/assets/cover-sweet-sway.jpg";
 import coverYouMakeMeVulnerable from "@/assets/cover-you-make-me-vulnerable.png";
 import coverAmaiYuragi from "@/assets/cover-amai-yuragi.jpg";
 import coverMyLittleStreusel from "@/assets/cover-my-little-streusel.jpg";
 
 const TRACKS: { title: string; accent: string; note: string; cover?: string }[] = [
-  { title: "Tu Dulce Vaiven", accent: "text-primary", note: "Spanish · English" },
+  {
+    title: "Tu Dulce Vaiven",
+    accent: "text-primary",
+    note: "Spanish · English",
+    cover: coverTuDulceVaiven,
+  },
   {
     title: "Sweet Sway",
     accent: "text-pinky",
