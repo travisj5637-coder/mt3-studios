@@ -69,7 +69,7 @@ export default function Hero() {
   const { t } = useLanguage();
 
   return (
-    <section id="top" className="grain relative overflow-hidden pb-20 pt-32 sm:pt-40">
+    <section id="top" className="relative overflow-hidden pb-20 pt-32 sm:pt-40">
 
       <FlatlineWave />
 
