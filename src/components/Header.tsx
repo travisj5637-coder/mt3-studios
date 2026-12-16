@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { Menu, X, ShoppingBag, Sparkles } from "lucide-react";
+import { Link } from "react-router-dom";
+import { Menu, X, ShoppingBag, Sparkles, FileText } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Logo from "./Logo";
@@ -13,6 +14,8 @@ const LINKS = [
   { href: "#shop", key: "nav.shop" },
   { href: "#contact", key: "nav.contact" },
 ];
+
+const LYRICS_LINK = "/lyrics";
 
 export default function Header() {
   const { t } = useLanguage();
@@ -51,6 +54,13 @@ export default function Header() {
 
         <div className="hidden items-center gap-3 lg:flex">
           <LanguageSwitcher />
+          <Link
+            to={LYRICS_LINK}
+            className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary/50 px-4 py-2.5 text-sm font-medium text-muted-foreground transition-all hover:border-primary/50 hover:text-primary"
+          >
+            <FileText className="h-4 w-4" />
+            {t("music.lyrics")}
+          </Link>
           <a
             href="https://www.etsy.com/shop/MT3Studios"
             target="_blank"
@@ -88,6 +98,14 @@ export default function Header() {
                 {t(link.key)}
               </a>
             ))}
+            <Link
+              to={LYRICS_LINK}
+              onClick={() => setOpen(false)}
+              className="flex items-center gap-2 rounded-2xl px-4 py-3 text-base font-medium text-muted-foreground transition-colors hover:bg-secondary/70 hover:text-foreground"
+            >
+              <FileText className="h-4 w-4 text-primary" />
+              {t("music.lyrics")}
+            </Link>
           </nav>
         </div>
       )}

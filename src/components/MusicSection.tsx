@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { Music2, ExternalLink, FileText } from "lucide-react";
 import {
   Dialog,
@@ -118,10 +119,17 @@ export default function MusicSection() {
           {/* Track list */}
           <div className="lg:col-span-3">
             <div className="overflow-hidden rounded-[2rem] border border-border bg-card">
-              <div className="border-b border-border/60 px-6 py-4">
+              <div className="flex items-center justify-between border-b border-border/60 px-6 py-4">
                 <span className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
                   {t("music.track")}
                 </span>
+                <Link
+                  to="/lyrics"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary transition-colors hover:brightness-125"
+                >
+                  <FileText className="h-3.5 w-3.5" />
+                  {t("music.lyrics")} →
+                </Link>
               </div>
               <ul>
                 {TRACKS.map((track, i) => (
