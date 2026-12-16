@@ -87,14 +87,16 @@ export default function Hero() {
 
       <div className="relative mx-auto mt-10 max-w-6xl px-4 sm:px-6">
         <div className="mx-auto max-w-3xl text-center">
-          {/* tagline — the logo itself is rendered by the banner image above */}
-          <div className="text-sm font-medium tracking-[0.25em] text-foreground/90 sm:text-base">
-            {t("hero.tagline")}
-          </div>
+          {/* tagline + catalyst, stacked in one bubble — the logo is the banner above */}
           <div className="mt-4 flex justify-center">
-            <span className="glass-chip inline-flex items-center gap-2 rounded-full border border-white/50 px-4 py-1.5 text-xs font-semibold tracking-wide text-foreground sm:text-sm">
-              <Sparkles className="h-3.5 w-3.5" />
-              {t("hero.catalyst")}
+            <span className="glass-chip inline-flex flex-col items-center gap-0.5 rounded-3xl border border-white/50 px-6 py-3">
+              <span className="text-sm font-semibold tracking-[0.25em] text-foreground sm:text-base">
+                {t("hero.tagline")}
+              </span>
+              <span className="inline-flex items-center gap-1.5 text-xs font-medium tracking-wide text-muted-foreground sm:text-sm">
+                <Sparkles className="h-3.5 w-3.5 text-primary" />
+                {t("hero.catalyst")}
+              </span>
             </span>
           </div>
 
