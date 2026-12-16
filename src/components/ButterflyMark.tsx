@@ -4,21 +4,21 @@ export default function ButterflyMark({ className = "h-8 w-8" }: { className?: s
       {/* Left upper wing */}
       <path
         d="M30 32C22 20 10 12 6 18c-3.5 5 1 16 8 20 5 3 11 3 16 1"
-        stroke="#22d3ee"
+        stroke="#34d399"
         strokeWidth="3.5"
         strokeLinecap="round"
       />
       {/* Left lower wing */}
       <path
         d="M30 38c-6 3-14 8-15 14-0.8 5 5 7 10 4 4.5-2.5 6.5-8 6-12"
-        stroke="#f472b6"
+        stroke="#2dd4bf"
         strokeWidth="3.5"
         strokeLinecap="round"
       />
       {/* Right upper wing */}
       <path
         d="M34 32c8-12 20-20 24-14 3.5 5-1 16-8 20-5 3-11 3-16 1"
-        stroke="#f472b6"
+        stroke="#2dd4bf"
         strokeWidth="3.5"
         strokeLinecap="round"
       />
@@ -39,7 +39,7 @@ export default function ButterflyMark({ className = "h-8 w-8" }: { className?: s
         strokeLinecap="round"
       />
       {/* Antenna tips */}
-      <circle cx="23" cy="15" r="1.8" fill="#22d3ee" />
+      <circle cx="23" cy="15" r="1.8" fill="#34d399" />
       <circle cx="41" cy="15" r="1.8" fill="#34d399" />
     </svg>
   );

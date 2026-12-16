@@ -25,7 +25,7 @@ export default function Artists() {
       ],
       accent: "text-primary",
       border: "hover:border-primary/60",
-      glow: "hover:shadow-[0_0_48px_-12px_rgba(34,211,238,0.55)]",
+      glow: "hover:shadow-[0_0_48px_-12px_rgba(52,211,153,0.55)]",
       ring: "border-primary/30",
       chip: "bg-primary/10 text-primary",
       portrait: (
@@ -49,7 +49,7 @@ export default function Artists() {
       ],
       accent: "text-pinky",
       border: "hover:border-pinky/60",
-      glow: "hover:shadow-[0_0_48px_-12px_rgba(244,114,182,0.55)]",
+      glow: "hover:shadow-[0_0_48px_-12px_rgba(45,212,191,0.55)]",
       ring: "border-pinky/30",
       chip: "bg-pinky/10 text-pinky",
       portrait: (

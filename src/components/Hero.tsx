@@ -37,10 +37,10 @@ function FlatlineWave() {
       >
         <defs>
           <linearGradient id="waveCyan" x1="0" y1="0" x2={W} y2="0" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#22d3ee" stopOpacity="0.9" />
-            <stop offset="45%" stopColor="#22d3ee" stopOpacity="1" />
-            <stop offset="70%" stopColor="#f472b6" stopOpacity="0.9" />
-            <stop offset="100%" stopColor="#f472b6" stopOpacity="0.9" />
+            <stop offset="0%" stopColor="#34d399" stopOpacity="0.9" />
+            <stop offset="45%" stopColor="#34d399" stopOpacity="1" />
+            <stop offset="70%" stopColor="#2dd4bf" stopOpacity="0.9" />
+            <stop offset="100%" stopColor="#2dd4bf" stopOpacity="0.9" />
           </linearGradient>
           <filter id="waveGlow" x="-20%" y="-50%" width="140%" height="200%">
             <feGaussianBlur stdDeviation="4" result="blur" />
@@ -56,9 +56,9 @@ function FlatlineWave() {
 
         {/* layered thin oscillating waveforms, each tapering to the flatline */}
         <path d={pathFor(11, 0, 62)} stroke="url(#waveCyan)" strokeWidth="1.75" fill="none" opacity="0.95" filter="url(#waveGlow)" />
-        <path d={pathFor(11, Math.PI / 2, 48)} stroke="#22d3ee" strokeWidth="1.25" fill="none" opacity="0.55" />
-        <path d={pathFor(22, 1.2, 34)} stroke="#38bdf8" strokeWidth="1" fill="none" opacity="0.45" />
-        <path d={pathFor(5.5, 0.6, 70)} stroke="#f472b6" strokeWidth="1" fill="none" opacity="0.3" />
+        <path d={pathFor(11, Math.PI / 2, 48)} stroke="#34d399" strokeWidth="1.25" fill="none" opacity="0.55" />
+        <path d={pathFor(22, 1.2, 34)} stroke="#2dd4bf" strokeWidth="1" fill="none" opacity="0.45" />
+        <path d={pathFor(5.5, 0.6, 70)} stroke="#a7f3d0" strokeWidth="1" fill="none" opacity="0.3" />
         <path d={pathFor(22, 2.4, 22)} stroke="#34d399" strokeWidth="0.75" fill="none" opacity="0.3" />
       </svg>
     </div>
@@ -86,7 +86,7 @@ export default function Hero() {
             {t("hero.presents")}
           </div>
 
-          <h1 className="font-display text-5xl font-extrabold leading-tight tracking-wide text-white drop-shadow-[0_0_24px_rgba(34,211,238,0.45)] sm:text-7xl">
+          <h1 className="font-display text-5xl font-extrabold leading-tight tracking-wide text-white drop-shadow-[0_0_24px_rgba(52,211,153,0.45)] sm:text-7xl">
             {t("hero.title1")}
           </h1>
 

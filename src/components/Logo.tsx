@@ -48,7 +48,7 @@ export function LogoImage({ size = "md" }: { size?: "sm" | "md" | "lg" }) {
         src={studioLogo}
         alt="M.T.3 Studios"
         className={cn(
-          "relative w-auto mix-blend-screen transition-[filter] duration-500 [filter:drop-shadow(0_0_14px_rgba(34,211,238,0.28))]",
+          "relative w-auto mix-blend-screen transition-[filter] duration-500 [filter:drop-shadow(0_0_14px_rgba(52,211,153,0.28))]",
           heights[size],
         )}
       />

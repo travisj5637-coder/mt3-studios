@@ -25,7 +25,7 @@ export default function About() {
                 <span className="pointer-events-none absolute right-4 top-4 h-4 w-4 rounded-tr-lg border-r-2 border-t-2 border-mint/60" />
                 <span className="pointer-events-none absolute bottom-4 left-4 h-4 w-4 rounded-bl-lg border-b-2 border-l-2 border-pinky/60" />
                 <span className="pointer-events-none absolute bottom-4 right-4 h-4 w-4 rounded-br-lg border-b-2 border-r-2 border-sky/60" />
-                <div className="mx-auto mb-5 flex h-24 w-24 items-center justify-center rounded-full border border-primary/30 bg-background/60 shadow-[0_0_40px_-8px_rgba(34,211,238,0.5)]">
+                <div className="mx-auto mb-5 flex h-24 w-24 items-center justify-center rounded-full border border-primary/30 bg-background/60 shadow-[0_0_40px_-8px_rgba(52,211,153,0.5)]">
                   <ButterflyMark className="h-14 w-14" />
                 </div>
                 <h3 className="font-display text-2xl font-bold">Milo Yasumiko</h3>

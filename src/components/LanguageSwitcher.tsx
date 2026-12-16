@@ -21,7 +21,7 @@ export default function LanguageSwitcher({ className }: { className?: string }) 
           className={cn(
             "rounded-full px-3 py-1.5 text-xs font-semibold tracking-wide transition-all duration-200",
             lang === l.code
-              ? "bg-primary text-primary-foreground shadow-[0_0_16px_-4px_rgba(34,211,238,0.7)]"
+              ? "bg-primary text-primary-foreground shadow-[0_0_16px_-4px_rgba(52,211,153,0.7)]"
               : "text-muted-foreground hover:text-foreground",
           )}
           aria-pressed={lang === l.code}

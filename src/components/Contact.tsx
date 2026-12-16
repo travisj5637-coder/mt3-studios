@@ -60,7 +60,7 @@ export default function Contact() {
             />
             <button
               type="submit"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-8 py-3.5 text-base font-semibold text-primary-foreground shadow-[0_0_32px_-8px_rgba(34,211,238,0.8)] transition-all duration-200 hover:brightness-110 hover:shadow-[0_0_44px_-6px_rgba(34,211,238,0.9)]"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-8 py-3.5 text-base font-semibold text-primary-foreground shadow-[0_0_32px_-8px_rgba(52,211,153,0.8)] transition-all duration-200 hover:brightness-110 hover:shadow-[0_0_44px_-6px_rgba(52,211,153,0.9)]"
             >
               {sent ? (
                 <>
