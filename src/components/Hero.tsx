@@ -70,10 +70,6 @@ export default function Hero() {
 
   return (
     <section id="top" className="grain relative overflow-hidden pb-20 pt-32 sm:pt-40">
-      {/* Backdrop */}
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-32 left-1/2 h-[500px] w-[800px] -translate-x-1/2 rounded-full bg-primary/10 blur-[120px]" />
-      </div>
 
       <FlatlineWave />
 

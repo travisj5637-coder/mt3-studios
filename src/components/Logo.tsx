@@ -39,8 +39,7 @@ export function LogoImage({ size = "md" }: { size?: "sm" | "md" | "lg" }) {
       {/* cyan aura behind the chrome lettering */}
       <span
         className={cn(
-          "absolute inset-x-6 bottom-0 top-1/3 rounded-full bg-primary/25 blur-2xl transition-opacity duration-500 group-hover/logo:opacity-100",
-          "opacity-60",
+          "pointer-events-none absolute inset-x-6 bottom-0 top-1/3 rounded-full bg-primary/20 opacity-0 transition-opacity duration-500 group-hover/logo:opacity-100",
         )}
         aria-hidden="true"
       />

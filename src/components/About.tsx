@@ -7,14 +7,9 @@ export default function About() {
 
   return (
     <section id="about" className="relative overflow-hidden py-20 sm:py-28">
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute left-1/2 top-0 h-96 w-[600px] -translate-x-1/2 rounded-full bg-mint/10 blur-[130px]" />
-      </div>
-
       <div className="relative mx-auto max-w-5xl px-4 sm:px-6">
         <div className="relative overflow-hidden rounded-[2.5rem] border border-border bg-card p-8 sm:p-12">
           <ButterflyMark className="absolute -right-10 -top-10 h-56 w-56 opacity-[0.07]" />
-          <div className="absolute -bottom-24 -left-24 h-64 w-64 rounded-full bg-pinky/10 blur-[90px]" />
 
           <div className="relative grid gap-10 lg:grid-cols-5">
             {/* Identity card */}
