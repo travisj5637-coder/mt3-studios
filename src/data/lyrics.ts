@@ -187,4 +187,62 @@ A simple love
 A love that's true
 Just you and me
 And the warmth of you`,
+  "Amai Yuragi": `Kimi wo miru to te ga furueru
+Kotoba mo dete konai yo
+Shigatsu no sora no hikari
+Mujaki na egao ni yureru
+
+Mune ga taiko no you ni naru
+Sora ni iro ga hirogaru
+
+Kono koi wa amai yuragi
+Sora e to tsurete iku yo
+Kimi no hitomi de takaku tobu
+Kimi to ireba mou juubun sa
+
+Amai yuragi, amai yuragi
+Kimi to ireba subete ga kagayaku
+Amai yuragi, amai yuragi
+Futari de tobu, amai yuragi
+
+Nooto ni kimi no namae kaku
+Issho ni tobu yume wo miru
+Yasashii egao wo kureru kimi
+Kimi no soba ni itai dake
+
+Hitomi ni mayoikonde iku
+Mou sametakunai yume
+
+Kono koi wa amai yuragi
+Sora e to tsurete iku yo
+Kimi no hitomi de takaku tobu
+Kimi to ireba mou juubun sa
+
+Amai yuragi, amai yuragi
+Kimi to ireba subete ga kagayaku
+Amai yuragi, amai yuragi
+Futari de tobu, amai yuragi
+
+Yuugure, futari de hanasu
+Sofa de kokoro ga yasuragu
+Kimi no kuuki ga boku wo kaeru
+Naze kowakatta no darou
+Kono uta wa kimi kara umareru
+
+Kimi ga waraeba toki ga tomaru
+Osore mo itami mo kieru
+Kumo no shita de dakishimetai
+Kono omoi wa kawaranai
+Futari dake no basho de
+Dare ni mo tomerarenai
+
+Kono koi wa amai yuragi
+Sora e to tsurete iku yo
+Kimi no hitomi de takaku tobu
+Kimi to ireba mou juubun sa
+
+Osanai koi
+Honmono no ai
+Zutto futari de
+Shiawase no naka`,
 };
