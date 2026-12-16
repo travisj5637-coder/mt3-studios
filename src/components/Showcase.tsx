@@ -37,7 +37,7 @@ const CARD_CLASSES: Record<
 function ImageryArt() {
   const images = [imagery1, imagery2, imagery3];
   return (
-    <div className="flex h-full w-full items-center justify-center bg-[#0b1220] p-2">
+    <div className="flex h-full w-full items-center justify-center bg-secondary/60 p-2">
       {images.map((src) => (
         <img
           key={src}
