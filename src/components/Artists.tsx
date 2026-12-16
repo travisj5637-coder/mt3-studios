@@ -2,34 +2,8 @@ import { ExternalLink, Music2, Guitar } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import SectionHeading from "./SectionHeading";
 import ButterflyMark from "./ButterflyMark";
+import miloPhoto from "@/assets/milo.png";
 import { cn } from "@/lib/utils";
-
-/* Stylized SVG portraits — placeholders until real photos are provided */
-function MiloPortrait() {
-  return (
-    <svg viewBox="0 0 200 200" className="h-full w-full" aria-hidden="true">
-      <defs>
-        <radialGradient id="miloBg" cx="50%" cy="35%" r="75%">
-          <stop offset="0%" stopColor="#0e7490" stopOpacity="0.55" />
-          <stop offset="100%" stopColor="#0b1220" />
-        </radialGradient>
-      </defs>
-      <rect width="200" height="200" fill="url(#miloBg)" />
-      <circle cx="100" cy="78" r="34" fill="#e2e8f0" opacity="0.9" />
-      <path
-        d="M100 112 C 70 130, 62 165, 62 200 L 138 200 C 138 165, 130 130, 100 112 Z"
-        fill="#22d3ee"
-        opacity="0.85"
-      />
-      <path d="M100 112 C 88 128, 86 150, 88 200 M100 112 C 112 128, 114 150, 112 200" stroke="#0b1220" strokeWidth="3" fill="none" opacity="0.4" />
-      {/* butterfly accent */}
-      <path d="M150 50 c 8-10 20-14 22-8 c 2 7-8 16-22 18 M150 50 c -8-10-20-14-22-8 c -2 7 8 16 22 18" stroke="#f472b6" strokeWidth="2.5" fill="none" opacity="0.9" />
-      {/* calm waves */}
-      <path d="M20 170 q 15-8 30 0 t 30 0 t 30 0 t 30 0" stroke="#34d399" strokeWidth="2" fill="none" opacity="0.5" />
-      <path d="M20 182 q 15-8 30 0 t 30 0 t 30 0 t 30 0" stroke="#22d3ee" strokeWidth="2" fill="none" opacity="0.35" />
-    </svg>
-  );
-}
 
 function SlashPortrait() {
   return (
@@ -76,7 +50,13 @@ export default function Artists() {
       glow: "hover:shadow-[0_0_48px_-12px_rgba(34,211,238,0.55)]",
       ring: "border-primary/30",
       chip: "bg-primary/10 text-primary",
-      portrait: <MiloPortrait />,
+      portrait: (
+        <img
+          src={miloPhoto}
+          alt="Milo Yasumiko"
+          className="h-full w-full object-cover object-[center_20%]"
+        />
+      ),
     },
     {
       name: "Slash",
