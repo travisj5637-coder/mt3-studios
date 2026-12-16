@@ -6,6 +6,7 @@ import coverTuDulceVaivenReimagined from "@/assets/cover-tu-dulce-vaiven-reimagi
 import coverSweetSway from "@/assets/cover-sweet-sway.jpg";
 import coverYouMakeMeVulnerable from "@/assets/cover-you-make-me-vulnerable.png";
 import coverAmaiYuragi from "@/assets/cover-amai-yuragi.jpg";
+import coverMyLittleStreusel from "@/assets/cover-my-little-streusel.jpg";
 
 const TRACKS: { title: string; accent: string; note: string; cover?: string }[] = [
   { title: "Tu Dulce Vaiven", accent: "text-primary", note: "Spanish · English" },
@@ -32,6 +33,12 @@ const TRACKS: { title: string; accent: string; note: string; cover?: string }[] 
     accent: "text-pinky",
     note: "Japanese",
     cover: coverAmaiYuragi,
+  },
+  {
+    title: "My Little Streusel",
+    accent: "text-mint",
+    note: "Slash Yasumiko",
+    cover: coverMyLittleStreusel,
   },
 ];
 
