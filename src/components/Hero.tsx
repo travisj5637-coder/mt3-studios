@@ -90,6 +90,11 @@ export default function Hero() {
             {t("hero.title1")}
           </h1>
 
+          {/* small white tagline */}
+          <div className="mt-2 text-sm font-medium tracking-[0.25em] text-white/90 sm:text-base">
+            {t("hero.tagline")}
+          </div>
+
           {/* artist names over the wave */}
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-6">
             <a
