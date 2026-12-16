@@ -1,6 +1,7 @@
 import { LanguageProvider } from "@/i18n/LanguageContext";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import Artists from "@/components/Artists";
 import Showcase from "@/components/Showcase";
 import MusicSection from "@/components/MusicSection";
 import Services from "@/components/Services";
@@ -17,6 +18,7 @@ export default function Index() {
         <Header />
         <main>
           <Hero />
+          <Artists />
           <Showcase />
           <MusicSection />
           <Services />
