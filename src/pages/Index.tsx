@@ -5,6 +5,7 @@ import Artists from "@/components/Artists";
 import NewRelease from "@/components/NewRelease";
 import Showcase from "@/components/Showcase";
 import MusicSection from "@/components/MusicSection";
+import TheBeginning from "@/components/TheBeginning";
 import Services from "@/components/Services";
 import About from "@/components/About";
 import Merch from "@/components/Merch";
@@ -23,6 +24,7 @@ export default function Index() {
           <NewRelease />
           <Artists />
           <MusicSection />
+          <TheBeginning />
           <Services />
           <About />
           <Merch />
