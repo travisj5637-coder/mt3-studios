@@ -16,7 +16,7 @@ export default function Footer() {
         src={footerDuo}
         alt=""
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 mx-auto h-full w-full max-w-5xl object-cover opacity-[0.22]"
+        className="pointer-events-none absolute inset-x-0 bottom-0 mx-auto h-full w-full max-w-5xl object-cover opacity-[0.34]"
         style={{
           maskImage: "linear-gradient(to top, black 0%, transparent 95%)",
           WebkitMaskImage: "linear-gradient(to top, black 0%, transparent 95%)",
