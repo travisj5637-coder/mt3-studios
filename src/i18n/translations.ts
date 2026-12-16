@@ -64,7 +64,7 @@ const en: Dict = {
   "music.lyrics": "Lyrics",
   "music.where": "Available on",
   "music.slash.label": "Slash Yasumiko — featured track",
-  "services.heading": "What We Make",
+  "services.heading": "Our Work",
   "services.sub": "Every project blends generative craft with human warmth.",
   "services.imagery.title": "Imagery",
   "services.imagery.desc":
