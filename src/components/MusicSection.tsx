@@ -1,4 +1,4 @@
-import { Music2, ExternalLink } from "lucide-react";
+import { Music2, ExternalLink, FileText } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import SectionHeading from "./SectionHeading";
 import ButterflyMark from "./ButterflyMark";
@@ -54,6 +54,8 @@ const SPOTIFY_SLASH_TRACK_EMBED =
   "https://open.spotify.com/embed/track/268rkVzp5YuJQTjyFsee3O?utm_source=generator&theme=0";
 
 const PLATFORMS = ["Spotify", "Apple Music", "Amazon Music", "YouTube Music"];
+
+const LYRICS_LINK = "https://linktr.ee/MT3Studios";
 
 export default function MusicSection() {
   const { t } = useLanguage();
@@ -137,6 +139,17 @@ export default function MusicSection() {
                       <div className={`font-semibold ${track.accent}`}>{track.title}</div>
                       <div className="text-xs text-muted-foreground">{track.note}</div>
                     </div>
+                    <a
+                      href={LYRICS_LINK}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${t("music.lyrics")}: ${track.title}`}
+                      className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-border bg-secondary/50 px-3 py-1.5 text-xs font-medium text-muted-foreground transition-all hover:border-primary/50 hover:text-primary"
+                    >
+                      <FileText className="h-3.5 w-3.5" />
+                      {t("music.lyrics")}
+                      <ExternalLink className="h-3 w-3 opacity-60" />
+                    </a>
                   </li>
                 ))}
               </ul>
