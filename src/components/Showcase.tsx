@@ -52,42 +52,15 @@ function ImageryArt() {
 
 
 function MusicArt() {
-  const bars = [14, 34, 58, 84, 110, 128, 96, 132, 104, 72, 92, 52, 74, 38, 20];
   return (
-    <svg viewBox="0 0 400 260" className="h-full w-full" aria-hidden="true">
-      <defs>
-        <radialGradient id="musicGlow" cx="50%" cy="50%" r="70%">
-          <stop offset="0%" stopColor="#0e7490" stopOpacity="0.35" />
-          <stop offset="100%" stopColor="#0b1220" />
-        </radialGradient>
-      </defs>
-      <rect width="400" height="260" fill="url(#musicGlow)" />
-      {/* equalizer bars with rounded caps, cycling cool tones */}
-      {bars.map((h, i) => (
-        <rect
-          key={i}
-          x={24 + i * 24}
-          y={130 - h / 2}
-          width="9"
-          height={h}
-          rx="4.5"
-          fill={i % 3 === 0 ? "#22d3ee" : i % 3 === 1 ? "#34d399" : "#f472b6"}
-          opacity={0.45 + (h / 132) * 0.55}
-        />
-      ))}
-      {/* flowing melody line through the bars */}
-      <path
-        d="M16 130 C 90 70, 160 180, 240 110 S 360 90, 388 124"
-        stroke="#e2e8f0"
-        strokeWidth="1.5"
-        fill="none"
-        opacity="0.4"
-      />
-      {/* butterfly dissolving into particles on the right */}
-      <circle cx="356" cy="60" r="3" fill="#22d3ee" opacity="0.8" />
-      <circle cx="370" cy="72" r="2" fill="#f472b6" opacity="0.6" />
-      <circle cx="344" cy="80" r="1.5" fill="#34d399" opacity="0.6" />
-    </svg>
+    <iframe
+      src="https://www.youtube.com/embed/y1ykkKPd0FE"
+      title="Milo Yasumiko — music short"
+      frameBorder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowFullScreen
+      className="mx-auto h-full w-full"
+    />
   );
 }
 
@@ -162,7 +135,7 @@ export default function Showcase() {
                   c.glow,
                 )}
               >
-                <div className="relative h-52 overflow-hidden border-b border-border/60 transition-transform duration-500 group-hover:scale-[1.02]">
+                <div className="relative h-80 overflow-hidden border-b border-border/60 transition-transform duration-500 group-hover:scale-[1.02]">
                   <div className="h-full w-full">
                     {card.art}
                   </div>
