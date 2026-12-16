@@ -66,9 +66,9 @@ const en: Dict = {
   "music.slash.label": "Slash Yasumiko — featured track",
   "services.heading": "What We Make",
   "services.sub": "Every project blends generative craft with human warmth.",
-  "services.imagery.title": "Imagery & Prints",
+  "services.imagery.title": "Imagery",
   "services.imagery.desc":
-    "Original AI artwork, sold as canvas, posters, and gallery pieces — no commissions.",
+    "Original AI artwork — printed on canvas, posters, and gallery pieces through our shop partners. No commissions.",
   "services.music.title": "Music Production",
   "services.music.desc":
     "Original songs and soundscapes, distributed worldwide on all major platforms.",
@@ -187,9 +187,9 @@ const es: Dict = {
   "about.chip.harbor": "Puerto seguro",
   "services.heading": "Lo Que Creamos",
   "services.sub": "Cada proyecto mezcla el oficio generativo con calidez humana.",
-  "services.imagery.title": "Imágenes y Estampas",
+  "services.imagery.title": "Imágenes",
   "services.imagery.desc":
-    "Arte IA original, vendido en lienzo, pósteres y piezas de galería — sin encargos.",
+    "Arte IA original — impreso en lienzo, pósteres y piezas de galería a través de nuestros socios. Sin encargos.",
   "services.music.title": "Producción Musical",
   "services.music.desc":
     "Canciones y paisajes sonoros originales, distribuidos en todo el mundo.",
@@ -295,8 +295,8 @@ const ja: Dict = {
   "about.chip.harbor": "安全な港",
   "services.heading": "私たちの制作",
   "services.sub": "すべてのプロジェクトに、生成技術と人の温かみを。",
-  "services.imagery.title": "イメージ＆プリント",
-  "services.imagery.desc": "オリジナルのAIアート。キャンバス、ポスター、ギャラリー作品として販売（オーダー受注は行いません）。",
+  "services.imagery.title": "イメージ",
+  "services.imagery.desc": "オリジナルのAIアート。パートナーショップを通じてキャンバス、ポスター、ギャラリー作品として印刷（オーダー受注は行いません）。",
   "services.music.title": "音楽制作",
   "services.music.desc": "オリジナルの楽曲とサウンドスケープを世界中に配信中。",
   "services.animation.title": "アニメーション",
