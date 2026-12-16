@@ -79,10 +79,6 @@
     -webkit-backdrop-filter: blur(16px);
   }
 
-  /* Tint Spotify embeds toward the studio's turquoise palette */
-  .spotify-turquoise {
-    filter: hue-rotate(90deg) saturate(1.35) brightness(1.05);
-  }
 
   .grain::before {
     content: "";

@@ -61,7 +61,7 @@ export default function MusicSection() {
             <div className="mb-3 text-center text-xs font-semibold uppercase tracking-widest text-primary">
               Milo Yasumiko
             </div>
-            <div className="spotify-turquoise overflow-hidden rounded-[2rem] border border-border shadow-2xl shadow-black/40">
+            <div className="overflow-hidden rounded-[2rem] border border-border shadow-2xl shadow-black/40">
               <iframe
                 title="Milo Yasumiko on Spotify"
                 src={SPOTIFY_ARTIST_EMBED}
@@ -77,7 +77,7 @@ export default function MusicSection() {
             <div className="mb-3 text-center text-xs font-semibold uppercase tracking-widest text-pinky">
               {t("music.slash.label")}
             </div>
-            <div className="spotify-turquoise overflow-hidden rounded-[2rem] border border-border shadow-2xl shadow-black/40">
+            <div className="overflow-hidden rounded-[2rem] border border-border shadow-2xl shadow-black/40">
               <iframe
                 title="Slash Yasumiko on Spotify"
                 src={SPOTIFY_SLASH_TRACK_EMBED}
