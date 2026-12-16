@@ -37,10 +37,10 @@ function FlatlineWave() {
       >
         <defs>
           <linearGradient id="waveCyan" x1="0" y1="0" x2={W} y2="0" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#34d399" stopOpacity="0.9" />
-            <stop offset="45%" stopColor="#34d399" stopOpacity="1" />
-            <stop offset="70%" stopColor="#2dd4bf" stopOpacity="0.9" />
-            <stop offset="100%" stopColor="#2dd4bf" stopOpacity="0.9" />
+            <stop offset="0%" stopColor="#05AD98" stopOpacity="0.9" />
+            <stop offset="45%" stopColor="#05AD98" stopOpacity="1" />
+            <stop offset="70%" stopColor="#4AE5C0" stopOpacity="0.9" />
+            <stop offset="100%" stopColor="#4AE5C0" stopOpacity="0.9" />
           </linearGradient>
           <filter id="waveGlow" x="-20%" y="-50%" width="140%" height="200%">
             <feGaussianBlur stdDeviation="4" result="blur" />
@@ -56,10 +56,10 @@ function FlatlineWave() {
 
         {/* layered thin oscillating waveforms, each tapering to the flatline */}
         <path d={pathFor(11, 0, 62)} stroke="url(#waveCyan)" strokeWidth="1.75" fill="none" opacity="0.95" filter="url(#waveGlow)" />
-        <path d={pathFor(11, Math.PI / 2, 48)} stroke="#34d399" strokeWidth="1.25" fill="none" opacity="0.55" />
-        <path d={pathFor(22, 1.2, 34)} stroke="#2dd4bf" strokeWidth="1" fill="none" opacity="0.45" />
-        <path d={pathFor(5.5, 0.6, 70)} stroke="#a7f3d0" strokeWidth="1" fill="none" opacity="0.3" />
-        <path d={pathFor(22, 2.4, 22)} stroke="#34d399" strokeWidth="0.75" fill="none" opacity="0.3" />
+        <path d={pathFor(11, Math.PI / 2, 48)} stroke="#4AE5C0" strokeWidth="1.25" fill="none" opacity="0.55" />
+        <path d={pathFor(22, 1.2, 34)} stroke="#245F73" strokeWidth="1" fill="none" opacity="0.8" />
+        <path d={pathFor(5.5, 0.6, 70)} stroke="#05AD98" strokeWidth="1" fill="none" opacity="0.3" />
+        <path d={pathFor(22, 2.4, 22)} stroke="#4AE5C0" strokeWidth="0.75" fill="none" opacity="0.3" />
       </svg>
     </div>
   );
@@ -72,9 +72,7 @@ export default function Hero() {
     <section id="top" className="grain relative overflow-hidden pb-20 pt-32 sm:pt-40">
       {/* Backdrop */}
       <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-32 left-1/2 h-[500px] w-[800px] -translate-x-1/2 rounded-full bg-sky/10 blur-[120px]" />
-        <div className="absolute -left-32 top-1/3 h-72 w-72 rounded-full bg-primary/10 blur-[100px]" />
-        <div className="absolute -right-24 top-1/2 h-72 w-72 rounded-full bg-pinky/10 blur-[100px]" />
+        <div className="absolute -top-32 left-1/2 h-[500px] w-[800px] -translate-x-1/2 rounded-full bg-primary/10 blur-[120px]" />
       </div>
 
       <FlatlineWave />
@@ -86,16 +84,16 @@ export default function Hero() {
             {t("hero.presents")}
           </div>
 
-          <h1 className="font-display text-5xl font-extrabold leading-tight tracking-wide text-white drop-shadow-[0_0_24px_rgba(52,211,153,0.45)] sm:text-7xl">
+          <h1 className="font-display text-5xl font-extrabold leading-tight tracking-wide text-foreground drop-shadow-[0_0_24px_rgba(5,173,152,0.35)] sm:text-7xl">
             {t("hero.title1")}
           </h1>
 
           {/* small white tagline */}
-          <div className="mt-2 text-sm font-medium tracking-[0.25em] text-white/90 sm:text-base">
+          <div className="mt-2 text-sm font-medium tracking-[0.25em] text-foreground/90 sm:text-base">
             {t("hero.tagline")}
           </div>
           <div className="mt-4 flex justify-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-white backdrop-blur-md sm:text-sm">
+            <span className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-foreground backdrop-blur-md sm:text-sm">
               <Sparkles className="h-3.5 w-3.5" />
               {t("hero.catalyst")}
             </span>
@@ -105,7 +103,7 @@ export default function Hero() {
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-6">
             <a
               href="#artists"
-              className="group inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white backdrop-blur-md transition-all hover:border-white/50 hover:bg-white/15 hover:shadow-[0_0_24px_-6px_rgba(255,255,255,0.5)]"
+              className="group inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-5 py-2.5 text-sm font-semibold text-foreground backdrop-blur-md transition-all hover:border-primary/60 hover:bg-primary/10 hover:shadow-[0_0_24px_-6px_rgba(5,173,152,0.5)]"
             >
               <Link2 className="h-3.5 w-3.5" />
               {t("hero.wave.milo")}
@@ -113,7 +111,7 @@ export default function Hero() {
             <span className="hidden text-muted-foreground sm:inline">·</span>
             <a
               href="#artists"
-              className="group inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white backdrop-blur-md transition-all hover:border-white/50 hover:bg-white/15 hover:shadow-[0_0_24px_-6px_rgba(255,255,255,0.5)]"
+              className="group inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-5 py-2.5 text-sm font-semibold text-foreground backdrop-blur-md transition-all hover:border-primary/60 hover:bg-primary/10 hover:shadow-[0_0_24px_-6px_rgba(5,173,152,0.5)]"
             >
               <Link2 className="h-3.5 w-3.5" />
               {t("hero.wave.slash")}
@@ -126,7 +124,7 @@ export default function Hero() {
               href="https://linktr.ee/MT3Studios"
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-8 py-3.5 text-base font-semibold text-white backdrop-blur-md transition-all duration-200 hover:border-white/50 hover:bg-white/15 hover:shadow-[0_0_32px_-6px_rgba(255,255,255,0.6)] sm:w-auto"
+              className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-8 py-3.5 text-base font-semibold text-primary-foreground transition-all duration-200 hover:brightness-110 hover:shadow-[0_0_32px_-6px_rgba(5,173,152,0.7)] sm:w-auto"
             >
               <Play className="h-4 w-4" />
               {t("hero.cta.stream")}
@@ -134,7 +132,7 @@ export default function Hero() {
             </a>
             <a
               href="#artists"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-8 py-3.5 text-base font-semibold text-white backdrop-blur-md transition-all duration-200 hover:border-white/50 hover:bg-white/15 hover:shadow-[0_0_32px_-6px_rgba(255,255,255,0.6)] sm:w-auto"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-border bg-card/60 px-8 py-3.5 text-base font-semibold text-foreground backdrop-blur-md transition-all duration-200 hover:border-primary/60 hover:bg-primary/10 hover:shadow-[0_0_32px_-6px_rgba(5,173,152,0.5)] sm:w-auto"
             >
               <Users className="h-4 w-4" />
               {t("hero.cta.artists")}

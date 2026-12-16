@@ -32,7 +32,7 @@ export default function Services() {
             return (
               <div
                 key={service.title}
-                className="group relative overflow-hidden rounded-[2rem] border border-border bg-card p-7 transition-all duration-300 hover:border-primary/40 hover:shadow-[0_0_40px_-16px_rgba(52,211,153,0.4)]"
+                className="group relative overflow-hidden rounded-[2rem] border border-border bg-card p-7 transition-all duration-300 hover:border-primary/40 hover:shadow-[0_0_40px_-16px_rgba(5,173,152,0.4)]"
               >
                 <div
                   className={cn(

@@ -1,6 +1,7 @@
 import { Shirt, Frame, StickyNote, Coffee, ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import SectionHeading from "./SectionHeading";
+import { ButterflyCluster } from "./Atmosphere";
 import { cn } from "@/lib/utils";
 
 const PRODUCT_STYLES = [
@@ -22,9 +23,7 @@ export default function Merch() {
 
   return (
     <section id="shop" className="relative overflow-hidden py-20 sm:py-28">
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -right-32 top-1/3 h-80 w-80 rounded-full bg-sky/10 blur-[110px]" />
-      </div>
+      <ButterflyCluster className="right-8 top-14 hidden sm:flex" />
 
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading heading={t("shop.heading")} sub={t("shop.sub")} accent="mint" />
@@ -36,7 +35,7 @@ export default function Merch() {
             return (
               <div
                 key={product.title}
-                className="group rounded-[2rem] border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-mint/40 hover:shadow-[0_0_40px_-16px_rgba(52,211,153,0.4)]"
+                className="group rounded-[2rem] border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-[0_0_40px_-16px_rgba(5,173,152,0.4)]"
               >
                 <span className={cn("mb-4 inline-flex rounded-2xl border p-3", s.chip)}>
                   <Icon className="h-5 w-5" />
@@ -53,7 +52,7 @@ export default function Merch() {
             href="https://www.etsy.com/shop/MT3StudioMerch"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-pinky px-8 py-3.5 text-base font-semibold text-background shadow-[0_0_32px_-8px_rgba(45,212,191,0.8)] transition-all duration-200 hover:brightness-110 hover:shadow-[0_0_44px_-6px_rgba(45,212,191,0.9)]"
+            className="inline-flex items-center gap-2 rounded-full bg-primary px-8 py-3.5 text-base font-semibold text-primary-foreground shadow-[0_0_32px_-8px_rgba(5,173,152,0.8)] transition-all duration-200 hover:brightness-110 hover:shadow-[0_0_44px_-6px_rgba(5,173,152,0.9)]"
           >
             {t("shop.visit")}
             <ArrowUpRight className="h-4 w-4" />

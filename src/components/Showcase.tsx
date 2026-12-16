@@ -17,19 +17,19 @@ const CARD_CLASSES: Record<
   cyan: {
     icon: "text-primary",
     ring: "hover:border-primary/60",
-    glow: "hover:shadow-[0_0_48px_-12px_rgba(52,211,153,0.5)]",
+    glow: "hover:shadow-[0_0_48px_-12px_rgba(5,173,152,0.5)]",
     chip: "bg-primary/10 text-primary border-primary/30",
   },
   pink: {
     icon: "text-pinky",
     ring: "hover:border-pinky/60",
-    glow: "hover:shadow-[0_0_48px_-12px_rgba(45,212,191,0.5)]",
+    glow: "hover:shadow-[0_0_48px_-12px_rgba(5,173,152,0.5)]",
     chip: "bg-pinky/10 text-pinky border-pinky/30",
   },
   mint: {
     icon: "text-mint",
     ring: "hover:border-mint/60",
-    glow: "hover:shadow-[0_0_48px_-12px_rgba(52,211,153,0.5)]",
+    glow: "hover:shadow-[0_0_48px_-12px_rgba(5,173,152,0.5)]",
     chip: "bg-mint/10 text-mint border-mint/30",
   },
 };

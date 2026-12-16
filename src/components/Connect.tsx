@@ -4,10 +4,10 @@ import SectionHeading from "./SectionHeading";
 import { cn } from "@/lib/utils";
 
 const LINK_STYLES = [
-  { icon: Link2, hover: "hover:border-primary/60", glow: "hover:shadow-[0_0_40px_-12px_rgba(52,211,153,0.5)]", color: "text-primary" },
-  { icon: Pin, hover: "hover:border-pinky/60", glow: "hover:shadow-[0_0_40px_-12px_rgba(45,212,191,0.5)]", color: "text-pinky" },
-  { icon: ShoppingBag, hover: "hover:border-mint/60", glow: "hover:shadow-[0_0_40px_-12px_rgba(52,211,153,0.5)]", color: "text-mint" },
-  { icon: Radio, hover: "hover:border-sky/60", glow: "hover:shadow-[0_0_40px_-12px_rgba(56,189,248,0.5)]", color: "text-sky" },
+  { icon: Link2, hover: "hover:border-primary/60", glow: "hover:shadow-[0_0_40px_-12px_rgba(5,173,152,0.45)]", color: "text-primary" },
+  { icon: Pin, hover: "hover:border-pinky/60", glow: "hover:shadow-[0_0_40px_-12px_rgba(5,173,152,0.4)]", color: "text-pinky" },
+  { icon: ShoppingBag, hover: "hover:border-mint/60", glow: "hover:shadow-[0_0_40px_-12px_rgba(5,173,152,0.45)]", color: "text-mint" },
+  { icon: Radio, hover: "hover:border-sky/60", glow: "hover:shadow-[0_0_40px_-12px_rgba(36,95,115,0.6)]", color: "text-sky" },
 ];
 
 export default function Connect() {

@@ -1,58 +1,59 @@
 import ButterflyMark from "./ButterflyMark";
 
-const DROPS = Array.from({ length: 24 }, (_, i) => ({
-  left: `${(i * 41) % 100}%`,
-  duration: `${1.6 + ((i * 7) % 10) / 6}s`,
-  delay: `${((i * 13) % 20) / 10}s`,
-  opacity: 0.25 + ((i * 3) % 5) / 8,
-}));
+/** Small static butterfly cluster, e.g. embedded near a section heading. */
+export function ButterflyCluster({
+  className = "",
+  size = "h-6 w-6",
+}: {
+  className?: string;
+  size?: string;
+}) {
+  return (
+    <div className={`butterfly-cluster ${className}`} aria-hidden="true">
+      <ButterflyMark className={`${size} -rotate-12`} />
+      <ButterflyMark className={`${size} rotate-6`} />
+      <ButterflyMark className={`${size} rotate-12`} />
+    </div>
+  );
+}
+
+const FIELD = [
+  { top: "6%", left: "4%", size: "h-6 w-6", rotate: -12 },
+  { top: "12%", right: "7%", size: "h-8 w-8", rotate: 10 },
+  { top: "24%", left: "10%", size: "h-5 w-5", rotate: 18 },
+  { top: "31%", right: "4%", size: "h-6 w-6", rotate: -8 },
+  { top: "42%", left: "3%", size: "h-7 w-7", rotate: 6 },
+  { top: "48%", right: "10%", size: "h-5 w-5", rotate: -16 },
+  { top: "58%", left: "8%", size: "h-6 w-6", rotate: 14 },
+  { top: "66%", right: "5%", size: "h-7 w-7", rotate: -6 },
+  { top: "76%", left: "5%", size: "h-5 w-5", rotate: 20 },
+  { top: "84%", right: "8%", size: "h-6 w-6", rotate: -14 },
+  { top: "92%", left: "12%", size: "h-5 w-5", rotate: 8 },
+  { top: "95%", right: "3%", size: "h-6 w-6", rotate: -10 },
+];
 
 export default function Atmosphere() {
   return (
     <>
-      {/* Drifting ambient orbs + film grain, fixed behind everything */}
-      <div className="orb orb-cyan" />
-      <div className="orb orb-pink" />
-      <div className="orb orb-mint" />
-      <div className="site-grain" />
+      {/* One-time spotlight shimmer intro */}
+      <div className="spotlight-sweep" aria-hidden="true" />
 
-      {/* Hero rain */}
-      <div className="rain" aria-hidden="true">
-        {DROPS.map((d, i) => (
-          <span
+      {/* Static butterfly pattern field, fixed behind everything */}
+      <div className="butterfly-field" aria-hidden="true">
+        {FIELD.map((b, i) => (
+          <div
             key={i}
-            className="rain-drop"
+            className="butterfly-pattern"
             style={{
-              left: d.left,
-              animationDuration: d.duration,
-              animationDelay: d.delay,
-              opacity: d.opacity,
+              top: b.top,
+              left: b.left,
+              right: b.right,
+              transform: `rotate(${b.rotate}deg)`,
             }}
-          />
+          >
+            <ButterflyMark className={b.size} />
+          </div>
         ))}
-      </div>
-
-      {/* Floating butterflies scattered down the page */}
-      <div
-        className="butterfly-float"
-        style={{ top: "18%", left: "6%", animationDuration: "9s" }}
-        aria-hidden="true"
-      >
-        <ButterflyMark className="h-9 w-9 opacity-[0.16]" />
-      </div>
-      <div
-        className="butterfly-float"
-        style={{ top: "44%", right: "5%", animationDuration: "12s", animationDelay: "1.5s" }}
-        aria-hidden="true"
-      >
-        <ButterflyMark className="h-7 w-7 opacity-[0.13]" />
-      </div>
-      <div
-        className="butterfly-float"
-        style={{ top: "72%", left: "9%", animationDuration: "10s", animationDelay: "3s" }}
-        aria-hidden="true"
-      >
-        <ButterflyMark className="h-8 w-8 opacity-[0.12]" />
       </div>
     </>
   );
