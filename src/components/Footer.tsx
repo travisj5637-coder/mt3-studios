@@ -2,14 +2,28 @@ import { ExternalLink } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Logo from "./Logo";
+import ButterflyMark from "./ButterflyMark";
+import footerDuo from "@/assets/footer-duo.png";
 
 export default function Footer() {
   const { t } = useLanguage();
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-border/60 py-12">
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+    <footer className="relative overflow-hidden border-t border-border/60">
+      {/* Duo image blended into the grey background */}
+      <img
+        src={footerDuo}
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 mx-auto h-full w-full max-w-5xl object-cover opacity-[0.14]"
+        style={{
+          maskImage: "linear-gradient(to top, black 0%, transparent 90%)",
+          WebkitMaskImage: "linear-gradient(to top, black 0%, transparent 90%)",
+        }}
+      />
+
+      <div className="relative mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="flex flex-col items-center gap-6 text-center">
           <a href="#top">
             <Logo size="md" />
@@ -44,6 +58,7 @@ export default function Footer() {
               Etsy <ExternalLink className="h-3 w-3" />
             </a>
           </div>
+          <ButterflyMark className="h-6 w-6 opacity-40" />
           <p className="text-xs text-muted-foreground/70">
             © {year} MT3 Studios. {t("footer.rights")}
           </p>

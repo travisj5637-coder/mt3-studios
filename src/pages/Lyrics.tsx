@@ -16,7 +16,7 @@ const ORDER = Object.keys(LYRICS);
 export default function Lyrics() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <header className="sticky top-0 z-50 glass-panel border-b border-border/60">
+      <header className="sticky top-0 z-50 glass-surface">
         <div className="mx-auto flex max-w-3xl items-center justify-between px-4 py-3 sm:px-6">
           <Link
             to="/"
@@ -45,7 +45,7 @@ export default function Lyrics() {
           </p>
         </div>
 
-        <nav className="mb-12 rounded-[2rem] border border-border bg-card p-5">
+        <nav className="glass-surface mb-12 rounded-[2rem] p-5">
           <div className="mb-3 text-center text-xs font-semibold uppercase tracking-widest text-muted-foreground">
             Jump to a song
           </div>
@@ -72,7 +72,7 @@ export default function Lyrics() {
               <article
                 key={title}
                 id={title}
-                className="overflow-hidden rounded-[2rem] border border-border bg-card"
+                className="glass-surface overflow-hidden rounded-[2rem]"
               >
                 <div className="flex items-center gap-3 border-b border-border/60 px-6 py-4">
                   <span className="rounded-full bg-secondary/70 p-2 text-muted-foreground">
