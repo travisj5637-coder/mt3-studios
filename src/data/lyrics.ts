@@ -245,4 +245,35 @@ Osanai koi
 Honmono no ai
 Zutto futari de
 Shiawase no naka`,
+  "My Little Streusel": `Wanna take a ride, go and see the lights
+Would you like to go with me under the mistletoe
+Let's go catch a vibe on a grand-venture
+Stay warm with me by the fireplace
+
+December's moving way too fast, So let's make every second last
+
+You're my little streusel
+So sweet, tender, and warm
+You melt away the cold I hold deep inside
+With you I feel a new self, a new light
+
+Yeah, you're the sugar on the top, Don't ever let the winter stop
+
+Would you like to get lost with me out in the woods
+Stay up with me 'til the snow falls
+Maybe get lost in a slow dance
+Share cocoa on the porch swing
+
+Cold air hitting on the window glass
+Kitchen's glowing while the hours pass
+Cinnamon and sugar on the counter top
+When I'm with you, I don't want the night to stop
+
+You're my little streusel
+So sweet, tender, and warm
+You melt away the cold I hold deep inside
+With you I feel a new self, a new light
+
+Yeah, you're the sugar on the top
+Don't ever let the winter stop`,
 };
