@@ -97,6 +97,25 @@
 
   /* --- Site atmosphere --- */
 
+  /* Hero image: full picture, bottom fades into the page background */
+  .hero-fade {
+    display: block;
+    -webkit-mask-image: linear-gradient(
+      to bottom,
+      black 0%,
+      black 62%,
+      hsl(0 0% 0% / 0.45) 80%,
+      transparent 100%
+    );
+    mask-image: linear-gradient(
+      to bottom,
+      black 0%,
+      black 62%,
+      hsl(0 0% 0% / 0.45) 80%,
+      transparent 100%
+    );
+  }
+
   /* Intro spotlight shimmer — one sweep across the page on load */
   .spotlight-sweep {
     position: fixed;

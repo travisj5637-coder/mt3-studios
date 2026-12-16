@@ -76,11 +76,11 @@ export default function Hero() {
 
       {/* Studio duo banner — blended into the grey background */}
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="mx-auto max-w-4xl overflow-hidden rounded-[2.5rem] border border-border shadow-2xl shadow-black/25">
+        <div className="relative mx-auto max-w-4xl">
           <img
             src={heroDuo}
             alt="Milo and Slash Yasumiko — M.T.3 Studios"
-            className="h-56 w-full object-cover object-top sm:h-80 lg:h-[26rem]"
+            className="hero-fade w-full"
           />
         </div>
       </div>
