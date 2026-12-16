@@ -43,7 +43,7 @@ export default function TheBeginning() {
         <div className="mt-14">
           <div className="mb-6 flex items-center justify-center gap-4">
             <div className="h-px w-16 bg-gradient-to-r from-transparent to-mint/40" />
-            <h3 className="font-display text-sm font-bold uppercase tracking-[0.3em] text-mint">
+            <h3 className="font-display text-xl font-bold uppercase tracking-[0.3em] text-mint sm:text-2xl">
               {t("beginning.early3d")}
             </h3>
             <div className="h-px w-16 bg-gradient-to-l from-transparent to-mint/40" />
