@@ -38,13 +38,13 @@ const CARD_CLASSES: Record<
 function ImageryArt() {
   const images = [imagery1, imagery2, imagery3];
   return (
-    <div className="grid h-full w-full grid-cols-3 gap-px bg-border/40">
-      {images.map((src, i) => (
+    <div className="flex h-full w-full items-center justify-center gap-1.5 bg-[#0b1220] p-1.5">
+      {images.map((src) => (
         <img
           key={src}
           src={src}
           alt=""
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+          className="h-full w-1/3 rounded-xl object-cover"
         />
       ))}
     </div>
@@ -187,8 +187,8 @@ export default function Showcase() {
                   c.glow,
                 )}
               >
-                <div className="relative h-44 overflow-hidden border-b border-border/60">
-                  <div className="h-full w-full transition-transform duration-500 group-hover:scale-105">
+                <div className="relative h-52 overflow-hidden border-b border-border/60 transition-transform duration-500 group-hover:scale-[1.02]">
+                  <div className="h-full w-full">
                     {card.art}
                   </div>
                   {/* subtle cool-tone veil that lifts on hover */}
