@@ -98,8 +98,8 @@ export default function Hero() {
             </span>
           </div>
 
-          {/* artist names over the wave */}
-          <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-6">
+          {/* artist names + CTAs, all in one row on desktop */}
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
             <a
               href="#artists"
               className="glass-chip group inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-base font-bold text-foreground transition-all hover:border-primary/60 hover:shadow-[0_0_24px_-6px_rgba(5,173,152,0.5)]"
@@ -115,15 +115,11 @@ export default function Hero() {
               <Link2 className="h-3.5 w-3.5" />
               {t("hero.wave.slash")}
             </a>
-          </div>
-
-          {/* CTA buttons */}
-          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <a
               href="https://linktr.ee/MT3Studios"
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-8 py-3.5 text-base font-semibold text-primary-foreground transition-all duration-200 hover:brightness-110 hover:shadow-[0_0_32px_-6px_rgba(5,173,152,0.7)] sm:w-auto"
+              className="group inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-2.5 text-base font-semibold text-primary-foreground transition-all duration-200 hover:brightness-110 hover:shadow-[0_0_32px_-6px_rgba(5,173,152,0.7)]"
             >
               <Play className="h-4 w-4" />
               {t("hero.cta.stream")}
@@ -131,21 +127,11 @@ export default function Hero() {
             </a>
             <a
               href="#artists"
-              className="glass-chip inline-flex w-full items-center justify-center gap-2 rounded-full px-8 py-3.5 text-base font-semibold text-foreground transition-all duration-200 hover:border-primary/60 hover:shadow-[0_0_32px_-6px_rgba(5,173,152,0.5)] sm:w-auto"
+              className="glass-chip inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5 text-base font-semibold text-foreground transition-all duration-200 hover:border-primary/60 hover:shadow-[0_0_32px_-6px_rgba(5,173,152,0.5)]"
             >
               <Users className="h-4 w-4" />
               {t("hero.cta.artists")}
             </a>
-          </div>
-
-          {/* single social-proof line */}
-          <div className="mt-10 flex justify-center">
-            <div className="glass-chip inline-flex items-center gap-2.5 rounded-full px-5 py-2.5">
-              <span className="font-display text-lg font-bold text-gradient-cool">5+</span>
-              <span className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                {t("hero.stat.platforms")}
-              </span>
-            </div>
           </div>
         </div>
       </div>
