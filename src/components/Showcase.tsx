@@ -116,7 +116,7 @@ export default function Showcase() {
   ];
 
   return (
-    <section id="work" className="relative py-20 sm:py-28">
+    <section id="work" className="section-band relative py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading heading={t("showcase.heading")} sub={t("showcase.sub")} />
 

@@ -21,7 +21,7 @@ export default function Connect() {
   ];
 
   return (
-    <section id="connect" className="relative py-20 sm:py-28">
+    <section id="connect" className="section-band relative py-20 sm:py-28">
       <div className="mx-auto max-w-4xl px-4 sm:px-6">
         <SectionHeading heading={t("connect.heading")} sub={t("connect.sub")} />
 
