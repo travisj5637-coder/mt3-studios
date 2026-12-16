@@ -11,7 +11,7 @@ export default function TheBeginning() {
   const { t } = useLanguage();
 
   return (
-    <section id="beginning" className="relative py-20 sm:py-28">
+    <section id="beginning" className="relative bg-mint/[0.03] py-20 sm:py-28">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading heading={t("beginning.heading")} accent="mint" />
 

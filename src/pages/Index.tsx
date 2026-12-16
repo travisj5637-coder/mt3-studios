@@ -12,11 +12,13 @@ import Merch from "@/components/Merch";
 import Connect from "@/components/Connect";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import Atmosphere from "@/components/Atmosphere";
 
 export default function Index() {
   return (
     <LanguageProvider>
-      <div className="min-h-screen bg-background text-foreground">
+      <div className="relative min-h-screen bg-background text-foreground">
+        <Atmosphere />
         <Header />
         <main>
           <Hero />

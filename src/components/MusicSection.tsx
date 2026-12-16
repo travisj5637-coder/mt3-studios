@@ -76,7 +76,7 @@ export default function MusicSection() {
   const [openLyrics, setOpenLyrics] = useState<string | null>(null);
 
   return (
-    <section id="music" className="relative overflow-hidden py-20 sm:py-28">
+    <section id="music" className="relative overflow-hidden bg-pinky/[0.03] py-20 sm:py-28">
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute right-0 top-1/4 h-80 w-80 rounded-full bg-pinky/10 blur-[110px]" />
         <div className="absolute -left-24 bottom-0 h-72 w-72 rounded-full bg-primary/10 blur-[110px]" />
