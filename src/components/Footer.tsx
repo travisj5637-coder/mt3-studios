@@ -27,7 +27,7 @@ export default function Footer() {
             </a>
             <span className="text-border">·</span>
             <a
-              href="https://www.pinterest.com/search/pins/?q=mt3%20studios"
+              href="https://pin.it/2qLXGUJl3"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-pinky"
