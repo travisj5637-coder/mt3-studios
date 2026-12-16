@@ -3,11 +3,6 @@ import { useLanguage } from "@/i18n/LanguageContext";
 import heroDuo from "@/assets/hero-duo.png";
 import SmokeFire from "./SmokeFire";
 
-const STATS = [
-  { value: "20+", key: "hero.stat.projects" },
-  { value: "3", key: "hero.stat.languages" },
-  { value: "5+", key: "hero.stat.platforms" },
-];
 
 /** Builds a smooth path of thin oscillating waveforms, amplitude 0 at both edges. */
 function wavePath(W: number, steps: number, mid: number, freq: number, phase: number, amp: number) {
@@ -143,21 +138,6 @@ export default function Hero() {
             </a>
           </div>
 
-          <div className="mt-14 grid grid-cols-3 gap-4">
-            {STATS.map((s) => (
-              <div
-                key={s.key}
-                className="glass-panel rounded-3xl border border-border/70 px-3 py-5"
-              >
-                <div className="font-display text-2xl font-bold text-gradient-cool sm:text-3xl">
-                  {s.value}
-                </div>
-                <div className="mt-1 text-[11px] uppercase tracking-wider text-muted-foreground sm:text-xs">
-                  {t(s.key)}
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>
