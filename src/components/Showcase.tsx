@@ -1,7 +1,13 @@
+import { useState } from "react";
 import { ArrowUpRight, ImageIcon, Music, Film } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import SectionHeading from "./SectionHeading";
+import imagery1 from "@/assets/imagery-1.png";
+import imagery2 from "@/assets/imagery-2.jpg";
+import imagery3 from "@/assets/imagery-3.jpg";
 import { cn } from "@/lib/utils";
+
+const IMAGERY_ARTS = [imagery1, imagery2, imagery3];
 
 type CardStyle = "cyan" | "pink" | "mint";
 
