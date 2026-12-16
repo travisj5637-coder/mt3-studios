@@ -35,7 +35,7 @@ export default function Merch() {
             return (
               <div
                 key={product.title}
-                className="group rounded-[2rem] border border-border bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-[0_0_40px_-16px_rgba(5,173,152,0.4)]"
+                className="glass-surface group rounded-[2rem] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-[0_0_40px_-16px_rgba(5,173,152,0.4)]"
               >
                 <span className={cn("mb-4 inline-flex rounded-2xl border p-3", s.chip)}>
                   <Icon className="h-5 w-5" />

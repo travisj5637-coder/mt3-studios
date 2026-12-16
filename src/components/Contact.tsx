@@ -32,7 +32,7 @@ export default function Contact() {
 
         <form
           onSubmit={handleSubmit}
-          className="rounded-[2.5rem] border border-border bg-card p-6 sm:p-8"
+          className="glass-surface rounded-[2.5rem] p-6 sm:p-8"
         >
           <div className="grid gap-4">
             <div className="grid gap-4 sm:grid-cols-2">

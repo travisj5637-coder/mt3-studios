@@ -76,7 +76,7 @@ export default function Artists() {
               <div
                 key={artist.name}
                 className={cn(
-                  "group flex flex-col overflow-hidden rounded-[2rem] border border-border bg-card transition-all duration-300",
+                  "glass-surface group flex flex-col overflow-hidden rounded-[2rem] transition-all duration-300",
                   artist.border,
                   artist.glow,
                 )}

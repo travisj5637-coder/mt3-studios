@@ -80,7 +80,76 @@
     background: hsl(220 8% 22%);
   }
 
-  /* Solid frosted-glass pill: translucent fill + inner highlight + depth shadow */
+  /* Medium frosted glass: translucent fill + inner highlight + depth shadow
+     + animated teal shimmer edge. Use on any rounded surface. */
+  .glass-surface {
+    position: relative;
+    background: linear-gradient(
+      180deg,
+      hsl(0 0% 100% / 0.5) 0%,
+      hsl(0 0% 100% / 0.22) 100%
+    );
+    backdrop-filter: blur(16px) saturate(1.25);
+    -webkit-backdrop-filter: blur(16px) saturate(1.25);
+    box-shadow:
+      inset 0 1px 0 hsl(0 0% 100% / 0.65),
+      inset 0 -1px 0 hsl(220 10% 12% / 0.08),
+      0 12px 32px -12px hsl(220 10% 12% / 0.35);
+  }
+
+  /* Shimmer ring: a bright teal gleam travels around the edge.
+     Subtly visible at rest, intensified on hover. */
+  .glass-surface::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: conic-gradient(
+      from var(--shimmer-angle, 0deg),
+      transparent 0deg,
+      transparent 300deg,
+      hsl(172 91% 35% / 0.1) 320deg,
+      hsl(172 91% 35% / 0.75) 345deg,
+      hsl(172 80% 80% / 0.9) 352deg,
+      hsl(172 91% 35% / 0.75) 358deg,
+      transparent 360deg
+    );
+    -webkit-mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.45s ease;
+    pointer-events: none;
+    animation: edge-shimmer 5s linear infinite;
+  }
+
+  /* On hover the shimmer ring brightens to full strength */
+  .glass-surface:hover::before {
+    opacity: 1;
+  }
+
+  @property --shimmer-angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+  }
+
+  @keyframes edge-shimmer {
+    to { --shimmer-angle: 360deg; }
+  }
+
+  /* Shimmer edge is always subtly visible; hover intensifies it */
+  .glass-surface::before {
+    opacity: 0.35;
+  }
+
+  /* Solid frosted-glass pill (smaller radius, sits on top of glass-surface) */
   .glass-chip {
     background: linear-gradient(
       180deg,

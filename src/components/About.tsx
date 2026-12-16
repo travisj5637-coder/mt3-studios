@@ -8,7 +8,7 @@ export default function About() {
   return (
     <section id="about" className="relative overflow-hidden py-20 sm:py-28">
       <div className="relative mx-auto max-w-5xl px-4 sm:px-6">
-        <div className="relative overflow-hidden rounded-[2.5rem] border border-border bg-card p-8 sm:p-12">
+        <div className="glass-surface relative overflow-hidden rounded-[2.5rem] p-8 sm:p-12">
           <ButterflyMark className="absolute -right-10 -top-10 h-56 w-56 opacity-[0.07]" />
 
           <div className="relative grid gap-10 lg:grid-cols-5">

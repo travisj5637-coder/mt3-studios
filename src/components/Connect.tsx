@@ -36,7 +36,7 @@ export default function Connect() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className={cn(
-                  "group flex items-center gap-4 rounded-[2rem] border border-border bg-card p-5 transition-all duration-300",
+                  "glass-surface group flex items-center gap-4 rounded-[2rem] p-5 transition-all duration-300",
                   s.hover,
                   s.glow,
                 )}

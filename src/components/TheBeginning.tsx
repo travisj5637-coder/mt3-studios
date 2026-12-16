@@ -25,7 +25,7 @@ export default function TheBeginning() {
           {EMBED_SOURCES.map((src) => (
             <div
               key={src}
-              className="overflow-hidden rounded-[2rem] border border-border bg-card shadow-sm"
+              className="glass-surface overflow-hidden rounded-[2rem] shadow-sm"
             >
               <iframe
                 src={src}

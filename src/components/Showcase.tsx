@@ -130,7 +130,7 @@ export default function Showcase() {
                 target={card.link.startsWith("#") ? undefined : "_blank"}
                 rel="noopener noreferrer"
                 className={cn(
-                  "group relative flex flex-col overflow-hidden rounded-[2rem] border border-border bg-card transition-all duration-300",
+                  "glass-surface group relative flex flex-col overflow-hidden rounded-[2rem] transition-all duration-300",
                   c.ring,
                   c.glow,
                 )}

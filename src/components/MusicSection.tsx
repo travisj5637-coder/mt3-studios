@@ -122,7 +122,7 @@ export default function MusicSection() {
         <div className="grid gap-6 lg:grid-cols-5">
           {/* Track list */}
           <div className="lg:col-span-3">
-            <div className="overflow-hidden rounded-[2rem] border border-border bg-card">
+            <div className="glass-surface overflow-hidden rounded-[2rem]">
               <div className="flex items-center justify-between border-b border-border/60 px-6 py-4">
                 <span className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
                   {t("music.track")}
@@ -176,7 +176,7 @@ export default function MusicSection() {
 
           {/* Platforms + Milo identity */}
           <div className="flex flex-col gap-6 lg:col-span-2">
-            <div className="rounded-[2rem] border border-border bg-card p-6">
+            <div className="glass-surface rounded-[2rem] p-6">
               <h3 className="mb-4 text-xs font-semibold uppercase tracking-widest text-muted-foreground">
                 {t("music.where")}
               </h3>
