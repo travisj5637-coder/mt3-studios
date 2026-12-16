@@ -23,6 +23,7 @@ const en: Dict = {
   "hero.wave.slash": "Slash Yasumiko",
   "hero.cta.stream": "Stream Now",
   "hero.cta.artists": "The Artists",
+  "beginning.heading": "THE BEGINNING",
   "release.heading": "New Release",
   "release.sub": "Watch the latest — a new voice from MT3 Studios.",
   "artists.heading": "THE ARTISTS",
@@ -62,7 +63,7 @@ const en: Dict = {
   "services.sub": "Every project blends generative craft with human warmth.",
   "services.imagery.title": "Imagery & Prints",
   "services.imagery.desc":
-    "Commissioned AI artwork turned into canvas, posters, and gallery pieces.",
+    "Original AI artwork, made by me and sold as canvas, posters, and gallery pieces — no commissions.",
   "services.music.title": "Music Production",
   "services.music.desc":
     "Original songs and soundscapes, distributed worldwide on all major platforms.",
@@ -178,7 +179,7 @@ const es: Dict = {
   "services.sub": "Cada proyecto mezcla el oficio generativo con calidez humana.",
   "services.imagery.title": "Imágenes y Estampas",
   "services.imagery.desc":
-    "Arte IA por encargo convertido en lienzo, pósteres y piezas de galería.",
+    "Arte IA original, creado por mí y vendido en lienzo, pósteres y piezas de galería — sin encargos.",
   "services.music.title": "Producción Musical",
   "services.music.desc":
     "Canciones y paisajes sonoros originales, distribuidos en todo el mundo.",
@@ -280,7 +281,7 @@ const ja: Dict = {
   "services.heading": "私たちの制作",
   "services.sub": "すべてのプロジェクトに、生成技術と人の温かみを。",
   "services.imagery.title": "イメージ＆プリント",
-  "services.imagery.desc": "オーダーメイドのAIアートを一斗ろ、キャンバス、ポスター、ギャラリー作品に。",
+  "services.imagery.desc": "私自身が制作したオリジナルのAIアート。キャンバス、ポスター、ギャラリー作品として販売（オーダー受注は行いません）。",
   "services.music.title": "音楽制作",
   "services.music.desc": "オリジナルの楽曲とサウンドスケープを世界中に配信中。",
   "services.animation.title": "アニメーション",
