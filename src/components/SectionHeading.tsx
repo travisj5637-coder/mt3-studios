@@ -26,7 +26,9 @@ export default function SectionHeading({ heading, sub, accent = "cyan" }: Props)
       <div
         className={`mx-auto mt-4 h-1 w-16 rounded-full bg-gradient-to-r ${accentBar[accent]}`}
       />
-      {sub && <p className="mt-4 text-base text-muted-foreground sm:text-lg">{sub}</p>}
+      {sub && (
+        <p className="mt-4 text-lg font-semibold text-foreground sm:text-xl">{sub}</p>
+      )}
     </div>
   );
 }

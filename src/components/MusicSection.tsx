@@ -102,7 +102,7 @@ export default function MusicSection() {
             </div>
           </div>
           <div>
-            <div className="mb-3 text-center text-xs font-semibold uppercase tracking-widest text-pinky">
+            <div className="mb-3 text-center text-base font-bold tracking-wide text-pinky sm:text-lg">
               {t("music.slash.label")}
             </div>
             <div className="overflow-hidden rounded-[2rem] border border-border shadow-2xl shadow-black/40">

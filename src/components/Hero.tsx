@@ -107,7 +107,7 @@ export default function Hero() {
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-6">
             <a
               href="#artists"
-              className="glass-chip group inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-foreground transition-all hover:border-primary/60 hover:shadow-[0_0_24px_-6px_rgba(5,173,152,0.5)]"
+              className="glass-chip group inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-base font-bold text-foreground transition-all hover:border-primary/60 hover:shadow-[0_0_24px_-6px_rgba(5,173,152,0.5)]"
             >
               <Link2 className="h-3.5 w-3.5" />
               {t("hero.wave.milo")}
@@ -115,7 +115,7 @@ export default function Hero() {
             <span className="hidden text-muted-foreground sm:inline">·</span>
             <a
               href="#artists"
-              className="glass-chip group inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-foreground transition-all hover:border-primary/60 hover:shadow-[0_0_24px_-6px_rgba(5,173,152,0.5)]"
+              className="glass-chip group inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-base font-bold text-foreground transition-all hover:border-primary/60 hover:shadow-[0_0_24px_-6px_rgba(5,173,152,0.5)]"
             >
               <Link2 className="h-3.5 w-3.5" />
               {t("hero.wave.slash")}
