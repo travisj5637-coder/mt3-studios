@@ -82,7 +82,7 @@ export default function Showcase() {
       title: t("showcase.imagery.title"),
       desc: t("showcase.imagery.desc"),
       art: <ImageryArt />,
-      link: "https://pin.it/2qLXGUJl3",
+      link: "https://www.pinterest.com/MT3_Studios/",
       linkLabel: t("showcase.view"),
     },
     {
