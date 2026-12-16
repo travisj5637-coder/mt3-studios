@@ -8,9 +8,8 @@ import {
   FaTiktok,
   FaInstagram,
   FaFacebook,
-  FaLink,
+  FaLinktree,
 } from "react-icons/fa6";
-import { FaLinktree } from "react-icons/fa";
 
 type Social = {
   name: string;
