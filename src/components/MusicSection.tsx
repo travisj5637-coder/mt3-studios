@@ -13,6 +13,8 @@ const TRACKS = [
 
 const SPOTIFY_ARTIST_EMBED =
   "https://open.spotify.com/embed/artist/7JnzoaRCRWtVOp59Kca4iT?utm_source=generator&theme=0";
+const SPOTIFY_SLASH_TRACK_EMBED =
+  "https://open.spotify.com/embed/track/268rkVzp5YuJQTjyFsee3O?utm_source=generator&theme=0";
 
 const PLATFORMS = ["Spotify", "Apple Music", "Amazon Music", "YouTube Music"];
 
@@ -29,18 +31,39 @@ export default function MusicSection() {
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading heading={t("music.heading")} sub={t("music.sub")} accent="pink" />
 
-        {/* Spotify artist player — streamable, no downloads */}
-        <div className="mx-auto mb-8 max-w-3xl">
-          <div className="overflow-hidden rounded-[2rem] border border-border shadow-2xl shadow-black/40">
-            <iframe
-              title="MT3 Studios on Spotify"
-              src={SPOTIFY_ARTIST_EMBED}
-              width="100%"
-              height="352"
-              style={{ border: 0 }}
-              loading="lazy"
-              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            />
+        {/* Spotify players — streamable, no downloads */}
+        <div className="mx-auto mb-8 grid max-w-5xl gap-6 lg:grid-cols-2">
+          <div>
+            <div className="mb-3 text-center text-xs font-semibold uppercase tracking-widest text-primary">
+              Milo Yasumiko
+            </div>
+            <div className="spotify-turquoise overflow-hidden rounded-[2rem] border border-border shadow-2xl shadow-black/40">
+              <iframe
+                title="Milo Yasumiko on Spotify"
+                src={SPOTIFY_ARTIST_EMBED}
+                width="100%"
+                height="352"
+                style={{ border: 0 }}
+                loading="lazy"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              />
+            </div>
+          </div>
+          <div>
+            <div className="mb-3 text-center text-xs font-semibold uppercase tracking-widest text-pinky">
+              {t("music.slash.label")}
+            </div>
+            <div className="spotify-turquoise overflow-hidden rounded-[2rem] border border-border shadow-2xl shadow-black/40">
+              <iframe
+                title="Slash Yasumiko on Spotify"
+                src={SPOTIFY_SLASH_TRACK_EMBED}
+                width="100%"
+                height="352"
+                style={{ border: 0 }}
+                loading="lazy"
+                allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              />
+            </div>
           </div>
         </div>
 
