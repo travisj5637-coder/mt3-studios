@@ -7,6 +7,8 @@ const EMBED_SOURCES = [
   "https://assets.pinterest.com/ext/embed.html?id=604537950029641859",
 ];
 
+const VIDEO_IDS = ["Qom9FhzXxTQ", "xJJ7aVJbBdM", "UxE9NLIV8xQ", "MK1rehUHyKs"];
+
 export default function TheBeginning() {
   const { t } = useLanguage();
 
@@ -30,6 +32,37 @@ export default function TheBeginning() {
                 title="Pinterest embed"
                 className="block"
               />
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {VIDEO_IDS.map((id) => (
+            <div
+              key={id}
+              className="glow-ring overflow-hidden rounded-[2rem] bg-black shadow-2xl shadow-black/50"
+            >
+              <div className="relative aspect-video w-full">
+                <iframe
+                  className="absolute inset-0 h-full w-full"
+                  src={`https://www.youtube-nocookie.com/embed/${id}`}
+                  title={`MT3 Studios video ${id}`}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  loading="lazy"
+                />
+              </div>
+              <div className="border-t border-border/60 p-3 text-center">
+                <a
+                  href={`https://youtu.be/${id}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-muted-foreground transition-colors hover:text-mint"
+                >
+                  youtu.be/{id}
+                </a>
+              </div>
             </div>
           ))}
         </div>
