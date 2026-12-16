@@ -4,6 +4,7 @@ import SectionHeading from "./SectionHeading";
 const EMBED_SOURCES = [
   "https://assets.pinterest.com/ext/embed.html?id=604537950029604402",
   "https://assets.pinterest.com/ext/embed.html?id=604537950029605739",
+  "https://assets.pinterest.com/ext/embed.html?id=604537950029641859",
 ];
 
 export default function TheBeginning() {
