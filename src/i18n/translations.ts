@@ -54,7 +54,7 @@ const en: Dict = {
   "showcase.listen": "Listen now",
   "music.heading": "The Sound of Milo",
   "music.sub":
-    "Milo Yasumiko — 安港子, “safe harbor child” — is a boy full of love with a huge heart to give. He has been through so much, and yet he stays on guard. His story unfolds across these songs:",
+    "Milo Yasumiko — 安港子, “safe harbor child” — is a boy full of love with a huge heart to give. He has been through so much, and yet he stays on guard. Alongside him, Slash Yasumiko brings his own voice to the studio. Their story unfolds across these songs:",
   "music.track": "Track",
   "music.where": "Available on",
   "music.slash.label": "Slash Yasumiko — featured track",
@@ -159,7 +159,7 @@ const es: Dict = {
   "showcase.listen": "Escuchar ahora",
   "music.heading": "El Sonido de Milo",
   "music.sub":
-    "Milo Yasumiko — 安港子, “niño puerto seguro” — es un niño lleno de amor con un corazón enorme para dar. Ha pasado por mucho, y aun así se mantiene en guardia. Su historia se despliega en estas canciones:",
+    "Milo Yasumiko — 安港子, “niño puerto seguro” — es un niño lleno de amor con un corazón enorme para dar. Ha pasado por mucho, y aun así se mantiene en guardia. Junto a él, Slash Yasumiko aporta su propia voz al estudio. Su historia se despliega en estas canciones:",
   "music.track": "Pista",
   "music.where": "Disponible en",
   "music.slash.label": "Slash Yasumiko — pista destacada",
@@ -262,7 +262,7 @@ const ja: Dict = {
   "showcase.listen": "今すぐ聴く",
   "music.heading": "Miloの音",
   "music.sub":
-    "Milo Yasumiko（安港子）—「安全な港の子ども」— は愛に満ちた、誰かに大きく愛を注げる男の子。たくさんの経験を経てそれでも警戒を怠らない。彼の物語はこれらの曲に宿っている：",
+    "Milo Yasumiko（安港子）—「安全な港の子ども」— は愛に満ちた、誰かに大きく愛を注げる男の子。たくさんの経験を経てそれでも警戒を怠らない。Slash Yasumikoとともに、この物語が曲の中へ宿っていく：",
   "music.track": "曲",
   "music.where": "配信:",
   "music.slash.label": "Slash Yasumiko — 注目曲",

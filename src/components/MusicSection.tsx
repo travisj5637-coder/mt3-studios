@@ -2,13 +2,37 @@ import { Music2, ExternalLink } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import SectionHeading from "./SectionHeading";
 import ButterflyMark from "./ButterflyMark";
+import coverTuDulceVaivenReimagined from "@/assets/cover-tu-dulce-vaiven-reimagined.jpg";
+import coverSweetSway from "@/assets/cover-sweet-sway.jpg";
+import coverYouMakeMeVulnerable from "@/assets/cover-you-make-me-vulnerable.png";
+import coverAmaiYuragi from "@/assets/cover-amai-yuragi.jpg";
 
-const TRACKS = [
+const TRACKS: { title: string; accent: string; note: string; cover?: string }[] = [
   { title: "Tu Dulce Vaiven", accent: "text-primary", note: "Spanish · English" },
-  { title: "Sweet Sway", accent: "text-pinky", note: "English" },
-  { title: "You Make Me Vulnerable", accent: "text-mint", note: "English" },
-  { title: "Tu Dulce Vaiven (Reimagined)", accent: "text-sky", note: "Spanish · English" },
-  { title: "Amai Yuragi", accent: "text-pinky", note: "Japanese" },
+  {
+    title: "Sweet Sway",
+    accent: "text-pinky",
+    note: "English",
+    cover: coverSweetSway,
+  },
+  {
+    title: "You Make Me Vulnerable",
+    accent: "text-mint",
+    note: "English",
+    cover: coverYouMakeMeVulnerable,
+  },
+  {
+    title: "Tu Dulce Vaiven (Reimagined)",
+    accent: "text-sky",
+    note: "Spanish · English",
+    cover: coverTuDulceVaivenReimagined,
+  },
+  {
+    title: "Amai Yuragi",
+    accent: "text-pinky",
+    note: "Japanese",
+    cover: coverAmaiYuragi,
+  },
 ];
 
 const SPOTIFY_ARTIST_EMBED =
@@ -85,9 +109,17 @@ export default function MusicSection() {
                     <span className="font-display w-6 text-sm font-bold text-muted-foreground">
                       {String(i + 1).padStart(2, "0")}
                     </span>
-                    <span className="rounded-full bg-secondary/70 p-2 text-muted-foreground transition-colors group-hover:text-primary">
-                      <Music2 className="h-4 w-4" />
-                    </span>
+                    {track.cover ? (
+                      <img
+                        src={track.cover}
+                        alt={`${track.title} cover`}
+                        className="h-12 w-12 rounded-xl border border-border/60 object-cover shadow-lg transition-transform duration-300 group-hover:scale-110"
+                      />
+                    ) : (
+                      <span className="rounded-full bg-secondary/70 p-2 text-muted-foreground transition-colors group-hover:text-primary">
+                        <Music2 className="h-4 w-4" />
+                      </span>
+                    )}
                     <div className="min-w-0 flex-1">
                       <div className={`font-semibold ${track.accent}`}>{track.title}</div>
                       <div className="text-xs text-muted-foreground">{track.note}</div>
