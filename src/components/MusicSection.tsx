@@ -11,6 +11,9 @@ const TRACKS = [
   { title: "Amai Yuragi", accent: "text-pinky", note: "Japanese" },
 ];
 
+const SPOTIFY_ARTIST_EMBED =
+  "https://open.spotify.com/embed/artist/7JnzoaRCRWtVOp59Kca4iT?utm_source=generator&theme=0";
+
 const PLATFORMS = ["Spotify", "Apple Music", "Amazon Music", "YouTube Music"];
 
 export default function MusicSection() {
@@ -25,6 +28,21 @@ export default function MusicSection() {
 
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading heading={t("music.heading")} sub={t("music.sub")} accent="pink" />
+
+        {/* Spotify artist player — streamable, no downloads */}
+        <div className="mx-auto mb-8 max-w-3xl">
+          <div className="overflow-hidden rounded-[2rem] border border-border shadow-2xl shadow-black/40">
+            <iframe
+              title="MT3 Studios on Spotify"
+              src={SPOTIFY_ARTIST_EMBED}
+              width="100%"
+              height="352"
+              style={{ border: 0 }}
+              loading="lazy"
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            />
+          </div>
+        </div>
 
         <div className="grid gap-6 lg:grid-cols-5">
           {/* Track list */}
