@@ -71,4 +71,62 @@ Yeah, a thousand disguises fell down at your feet
 Back in October when you said hi to me
 Not even anything yet—you're just the person that I like
 You make me vulnerable… and I'm trusting you`,
+  "Tu Dulce Vaiven (Reimagined)": `Mis manos tiemblan si te veo pasar
+No sé qué decir, me pongo a temblar
+Tienes el brillo de un cielo de abril
+Me haces sonreír con tu risa infantil
+
+Mi corazón late como un tambor
+Pintando el aire con mucho color
+
+Es este amor un dulce, dulce Vaivén
+Que me lleva al cielo y me hace sentir bien
+Tu mirada me hace volar muy alto ya
+Estando contigo no hay nada que falte canta
+
+Dulce vaivén, dulce vaivén
+Contigo todo se siente tan bien
+Dulce vaivén, dulce vaivén
+Volar contigo, mi dulce vaivén
+
+Escribo tu nombre en mi cuaderno sin parar
+Y me imagino que juntos vamos a volar
+Tienes un mundo lleno de risas para dar
+Y yo solo quiero a tu ladito siempre estar
+
+Me pierdo en tus ojos sin pensar
+Y no quiero jamás despertar
+
+Es este amor un dulce, dulce Vaivén
+Que me lleva al cielo y me hace sentir bien
+Tu mirada me hace volar muy alto ya
+Estando contigo no hay nada que falte canta
+
+Dulce vaivén, dulce vaivén
+Contigo todo se siente tan bien
+Dulce vaivén, dulce vaivén
+Volar contigo, mi dulce vaivén
+
+Cae la tarde, compartimos cena y conversación
+Se sienta en mi sofá con tanta paz en el corazón
+Su dulce vibra saca siempre lo mejor de mí
+Y me pregunto por qué tanto miedo antes sentí
+Si escribirte esta canción nace solo de ti
+
+Cuando te ríes se detiene el reloj
+No existe el miedo ni existe el dolor
+Bajo las nubes te quiero abrazar
+Este cariño nunca va a cambiar
+Solo tú y yo en nuestro propio lugar
+Nada en el mundo nos puede parar
+
+Es este amor un dulce, dulce Vaivén
+Que me lleva al cielo y me hace sentir bien
+Tu mirada me hace volar muy alto ya
+Estando contigo no hay nada que falte canta
+
+Amor de niño
+Amor de verdad
+Tú y yo por siempre
+En la felicidad`,
 };
