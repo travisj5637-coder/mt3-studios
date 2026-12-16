@@ -94,7 +94,7 @@ export default function Hero() {
           <div className="mt-2 text-sm font-medium tracking-[0.25em] text-white/90 sm:text-base">
             {t("hero.tagline")}
           </div>
-          <div className="mt-1 text-xs font-medium tracking-[0.15em] text-primary/80 sm:text-sm">
+          <div className="mt-2 text-sm font-medium tracking-normal text-primary sm:text-base">
             {t("hero.catalyst")}
           </div>
 
