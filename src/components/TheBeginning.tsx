@@ -40,7 +40,16 @@ export default function TheBeginning() {
           ))}
         </div>
 
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-14">
+          <div className="mb-6 flex items-center justify-center gap-4">
+            <div className="h-px w-16 bg-gradient-to-r from-transparent to-mint/40" />
+            <h3 className="font-display text-sm font-bold uppercase tracking-[0.3em] text-mint">
+              {t("beginning.early3d")}
+            </h3>
+            <div className="h-px w-16 bg-gradient-to-l from-transparent to-mint/40" />
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {VIDEO_IDS.map((id) => (
             <div
               key={id}
@@ -69,6 +78,7 @@ export default function TheBeginning() {
               </div>
             </div>
           ))}
+          </div>
         </div>
       </div>
     </section>
