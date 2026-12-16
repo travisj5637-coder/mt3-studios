@@ -95,7 +95,7 @@ export default function Hero() {
             {t("hero.tagline")}
           </div>
           <div className="mt-4 flex justify-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-primary backdrop-blur sm:text-sm">
+            <span className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-white backdrop-blur-md sm:text-sm">
               <Sparkles className="h-3.5 w-3.5" />
               {t("hero.catalyst")}
             </span>
@@ -105,7 +105,7 @@ export default function Hero() {
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-6">
             <a
               href="#artists"
-              className="group inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-5 py-2.5 text-sm font-semibold text-primary backdrop-blur transition-all hover:border-primary/70 hover:shadow-[0_0_24px_-6px_rgba(34,211,238,0.7)]"
+              className="group inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white backdrop-blur-md transition-all hover:border-white/50 hover:bg-white/15 hover:shadow-[0_0_24px_-6px_rgba(255,255,255,0.5)]"
             >
               <Link2 className="h-3.5 w-3.5" />
               {t("hero.wave.milo")}
@@ -113,7 +113,7 @@ export default function Hero() {
             <span className="hidden text-muted-foreground sm:inline">·</span>
             <a
               href="#artists"
-              className="group inline-flex items-center gap-2 rounded-full border border-pinky/40 bg-pinky/10 px-5 py-2.5 text-sm font-semibold text-pinky backdrop-blur transition-all hover:border-pinky/70 hover:shadow-[0_0_24px_-6px_rgba(244,114,182,0.7)]"
+              className="group inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-2.5 text-sm font-semibold text-white backdrop-blur-md transition-all hover:border-white/50 hover:bg-white/15 hover:shadow-[0_0_24px_-6px_rgba(255,255,255,0.5)]"
             >
               <Link2 className="h-3.5 w-3.5" />
               {t("hero.wave.slash")}
@@ -126,7 +126,7 @@ export default function Hero() {
               href="https://linktr.ee/MT3Studios"
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-8 py-3.5 text-base font-semibold text-primary-foreground shadow-[0_0_32px_-6px_rgba(34,211,238,0.8)] transition-all duration-200 hover:shadow-[0_0_44px_-4px_rgba(34,211,238,0.9)] hover:brightness-110 sm:w-auto"
+              className="group inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-8 py-3.5 text-base font-semibold text-white backdrop-blur-md transition-all duration-200 hover:border-white/50 hover:bg-white/15 hover:shadow-[0_0_32px_-6px_rgba(255,255,255,0.6)] sm:w-auto"
             >
               <Play className="h-4 w-4" />
               {t("hero.cta.stream")}
@@ -134,9 +134,9 @@ export default function Hero() {
             </a>
             <a
               href="#artists"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-border bg-secondary/50 px-8 py-3.5 text-base font-semibold text-foreground backdrop-blur transition-all duration-200 hover:border-pinky/50 hover:bg-secondary sm:w-auto"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-8 py-3.5 text-base font-semibold text-white backdrop-blur-md transition-all duration-200 hover:border-white/50 hover:bg-white/15 hover:shadow-[0_0_32px_-6px_rgba(255,255,255,0.6)] sm:w-auto"
             >
-              <Users className="h-4 w-4 text-pinky" />
+              <Users className="h-4 w-4" />
               {t("hero.cta.artists")}
             </a>
           </div>
