@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Menu, X, ShoppingBag, Sparkles } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import LanguageSwitcher from "./LanguageSwitcher";
-import ButterflyMark from "./ButterflyMark";
+import Logo from "./Logo";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
@@ -33,13 +33,8 @@ export default function Header() {
       )}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
-        <a href="#top" className="group flex items-center gap-2.5">
-          <ButterflyMark className="h-9 w-9 transition-transform duration-300 group-hover:scale-110" />
-          <div className="leading-tight">
-            <span className="font-display text-lg font-bold tracking-tight text-foreground">
-              MT3 <span className="text-gradient-cool">Studios</span>
-            </span>
-          </div>
+        <a href="#top" className="group">
+          <Logo size="md" className="transition-transform duration-300 group-hover:scale-[1.03]" />
         </a>
 
         <nav className="hidden items-center gap-1 lg:flex">

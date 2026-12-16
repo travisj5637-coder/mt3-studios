@@ -19,7 +19,12 @@ export default function About() {
           <div className="relative grid gap-10 lg:grid-cols-5">
             {/* Identity card */}
             <div className="lg:col-span-2">
-              <div className="rounded-[2rem] border border-primary/25 bg-gradient-to-b from-primary/10 to-transparent p-8 text-center">
+              <div className="relative rounded-[2rem] border border-primary/25 bg-gradient-to-b from-primary/10 to-transparent p-8 text-center">
+                {/* frame corner brackets, matching the studio logo format */}
+                <span className="pointer-events-none absolute left-4 top-4 h-4 w-4 rounded-tl-lg border-l-2 border-t-2 border-primary/60" />
+                <span className="pointer-events-none absolute right-4 top-4 h-4 w-4 rounded-tr-lg border-r-2 border-t-2 border-mint/60" />
+                <span className="pointer-events-none absolute bottom-4 left-4 h-4 w-4 rounded-bl-lg border-b-2 border-l-2 border-pinky/60" />
+                <span className="pointer-events-none absolute bottom-4 right-4 h-4 w-4 rounded-br-lg border-b-2 border-r-2 border-sky/60" />
                 <div className="mx-auto mb-5 flex h-24 w-24 items-center justify-center rounded-full border border-primary/30 bg-background/60 shadow-[0_0_40px_-8px_rgba(34,211,238,0.5)]">
                   <ButterflyMark className="h-14 w-14" />
                 </div>

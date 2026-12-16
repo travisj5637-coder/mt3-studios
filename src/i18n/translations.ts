@@ -66,6 +66,7 @@ const en: Dict = {
   "about.p2":
     "He comes out in several songs, including Tu Dulce Vaiven, Sweet Sway, You Make Me Vulnerable, Tu Dulce Vaiven (Reimagined), and Amai Yuragi. Through imagery, music, and animation, MT3 Studios tells his story in cool tones — harbor blues, soft pinks, and quiet greens.",
   "about.quote": "A safe harbor isn't a place. It's the people who let you rest.",
+  "logo.tag": "AI animation studio · imagery · music · motion",
   "about.chip.love": "Full of love",
   "about.chip.guard": "On guard",
   "about.chip.harbor": "Safe harbor",
@@ -139,6 +140,7 @@ const es: Dict = {
   "about.p1": "Milo Yasumiko es un niño lleno de amor, con un corazón enorme para dar a los demás. Ha pasado por mucho — y aun así se mantiene en guardia.",
   "about.p2": "Aparece en varias canciones, entre ellas Tu Dulce Vaiven, Sweet Sway, You Make Me Vulnerable, Tu Dulce Vaiven (Reimagined) y Amai Yuragi. A través de imágenes, música y animación, MT3 Studios cuenta su historia en tonos fríos — azules de puerto, rosas suaves y verdes tranquilos.",
   "about.quote": "Un puerto seguro no es un lugar: son las personas que te dejan descansar.",
+  "logo.tag": "estudio de animación IA · imágenes · música · movimiento",
   "about.chip.love": "Lleno de amor",
   "about.chip.guard": "En guardia",
   "about.chip.harbor": "Puerto seguro",
@@ -226,6 +228,7 @@ const ja: Dict = {
   "about.p1": "Milo Yasumikoは愛に満ちた男の子。誰かに大きく愛を注げる心を持つ。たくさんの経験を経て、それでも警戒を解かない。",
   "about.p2": "彼の姿は複数の曲に現れる — Tu Dulce Vaiven、Sweet Sway、You Make Me Vulnerable、Tu Dulce Vaiven (Reimagined)、Amai Yuragi。MT3 Studiosは、イメージ・音楽・アニメーションを通じて、彼の物語をクールトーン — 港の青、柔らかなピンク、静かな緑 — で語ります。",
   "about.quote": "安全な港とは場所ではない。安らかにさせてくれる人のこと。",
+  "logo.tag": "AIアニメーションスタジオ · イメージ · 音楽 · モーション",
   "about.chip.love": "愛に満ちて",
   "about.chip.guard": "警戒を解かず",
   "about.chip.harbor": "安全な港",

@@ -1,7 +1,7 @@
 import { ExternalLink } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import LanguageSwitcher from "./LanguageSwitcher";
-import ButterflyMark from "./ButterflyMark";
+import Logo from "./Logo";
 
 export default function Footer() {
   const { t } = useLanguage();
@@ -11,11 +11,8 @@ export default function Footer() {
     <footer className="border-t border-border/60 py-12">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="flex flex-col items-center gap-6 text-center">
-          <a href="#top" className="flex items-center gap-2.5">
-            <ButterflyMark className="h-8 w-8" />
-            <span className="font-display text-lg font-bold">
-              MT3 <span className="text-gradient-cool">Studios</span>
-            </span>
+          <a href="#top">
+            <Logo size="md" />
           </a>
           <p className="text-sm text-muted-foreground">{t("footer.tagline")}</p>
           <LanguageSwitcher />
