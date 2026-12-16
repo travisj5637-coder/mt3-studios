@@ -19,7 +19,7 @@ import coverMyLittleStreusel from "@/assets/cover-my-little-streusel.jpg";
 
 const TRACKS: { title: string; accent: string; note: string; cover?: string }[] = [
   {
-    title: "Tu Dulce Vaiven",
+    title: "Tu Dulce Vaivén",
     accent: "text-primary",
     note: "Spanish · English",
     cover: coverTuDulceVaiven,
@@ -37,7 +37,7 @@ const TRACKS: { title: string; accent: string; note: string; cover?: string }[] 
     cover: coverYouMakeMeVulnerable,
   },
   {
-    title: "Tu Dulce Vaiven (Reimagined)",
+    title: "Tu Dulce Vaivén (Reimagined)",
     accent: "text-sky",
     note: "Spanish · English",
     cover: coverTuDulceVaivenReimagined,

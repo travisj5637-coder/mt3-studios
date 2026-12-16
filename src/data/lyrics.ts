@@ -1,5 +1,5 @@
 export const LYRICS: Record<string, string> = {
-  "Tu Dulce Vaiven": `Mi manos tiemblan si te veo pasar
+  "Tu Dulce Vaivén": `Mi manos tiemblan si te veo pasar
 No sé qué decir, me pongo a temblar
 Tienes el brillo de un cielo de abril
 Me haces sonreír con tu risa infantil
@@ -71,7 +71,7 @@ Yeah, a thousand disguises fell down at your feet
 Back in October when you said hi to me
 Not even anything yet—you're just the person that I like
 You make me vulnerable… and I'm trusting you`,
-  "Tu Dulce Vaiven (Reimagined)": `Mis manos tiemblan si te veo pasar
+  "Tu Dulce Vaivén (Reimagined)": `Mis manos tiemblan si te veo pasar
 No sé qué decir, me pongo a temblar
 Tienes el brillo de un cielo de abril
 Me haces sonreír con tu risa infantil
