@@ -16,7 +16,7 @@ export default function Connect() {
   const links = [
     { label: t("connect.linktree"), href: "https://linktr.ee/MT3Studios", desc: "All studio links in one place" },
     { label: t("connect.pinterest"), href: "https://www.pinterest.com/search/pins/?q=mt3%20studios", desc: "Imagery boards & gallery pins" },
-    { label: t("connect.etsy"), href: "https://www.etsy.com/shop/MT3Studios", desc: "Shirts · canvas · posters · mugs" },
+    { label: t("connect.etsy"), href: "https://www.etsy.com/shop/MT3StudioMerch", desc: "Shirts · canvas · posters · mugs" },
     { label: t("connect.streaming"), href: "https://linktr.ee/MT3Studios", desc: "Spotify · Apple Music · Amazon Music" },
   ];
 

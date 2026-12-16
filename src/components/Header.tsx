@@ -62,7 +62,7 @@ export default function Header() {
             {t("music.lyrics")}
           </Link>
           <a
-            href="https://www.etsy.com/shop/MT3Studios"
+            href="https://www.etsy.com/shop/MT3StudioMerch"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground shadow-[0_0_24px_-6px_rgba(34,211,238,0.8)] transition-all duration-200 hover:shadow-[0_0_32px_-4px_rgba(34,211,238,0.9)] hover:brightness-110"

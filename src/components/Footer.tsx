@@ -36,7 +36,7 @@ export default function Footer() {
             </a>
             <span className="text-border">·</span>
             <a
-              href="https://www.etsy.com/shop/MT3Studios"
+              href="https://www.etsy.com/shop/MT3StudioMerch"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1 text-sm text-muted-foreground transition-colors hover:text-mint"
