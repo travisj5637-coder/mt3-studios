@@ -62,7 +62,13 @@ const SPOTIFY_ARTIST_EMBED =
 const SPOTIFY_SLASH_TRACK_EMBED =
   "https://open.spotify.com/embed/track/268rkVzp5YuJQTjyFsee3O?utm_source=generator&theme=0";
 
-const PLATFORMS = ["Spotify", "Apple Music", "Amazon Music", "YouTube Music"];
+const PLATFORMS: { name: string; href: string }[] = [
+  { name: "Spotify", href: "https://open.spotify.com/artist/7JnzoaRCRWtVOp59Kca4iT" },
+  { name: "Apple Music", href: "https://music.apple.com/us/artist/milo-yasumiko/6840286541" },
+  { name: "Amazon Music", href: "https://www.amazon.com/music/player/artists/B0HT6FMFJ9/milo-yasumiko" },
+  { name: "iHeartRadio", href: "https://www.iheart.com/artist/milo-yasumiko-53391151/" },
+  { name: "Qobuz", href: "https://www.qobuz.com/us-en/interpreter/milo-yasumiko/37106414" },
+];
 
 
 export default function MusicSection() {
@@ -179,13 +185,13 @@ export default function MusicSection() {
               <div className="flex flex-wrap gap-2">
                 {PLATFORMS.map((p) => (
                   <a
-                    key={p}
-                    href="https://linktr.ee/MT3Studios"
+                    key={p.name}
+                    href={p.href}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-full border border-border bg-secondary/50 px-4 py-2 text-sm font-medium text-foreground transition-all hover:border-primary/50 hover:text-primary"
                   >
-                    {p}
+                    {p.name}
                     <ExternalLink className="h-3 w-3 opacity-60" />
                   </a>
                 ))}
