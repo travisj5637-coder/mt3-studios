@@ -95,13 +95,13 @@ const en: Dict = {
   "about.slash.name": "Slash Yasumiko",
   "about.slash.meaning": "The studio's other half — cool tones, quiet strength",
   "about.slash.p1":
-    "Slash Yasumiko is Milo's counterpart — the steadier, quieter voice of the studio. Where Milo brings warmth, Slash brings calm: a watchful presence who keeps the stories grounded.",
+    "Slash Yasumiko is Milo's counterpart — as guarded as Milo, and just as full of warmth. Two halves of the same heart, each keeping the other steady.",
   "about.slash.p2":
     "He lends his voice across the catalog, from Two Voices, One Sound to My Little Streusel — the deep counterpoint to Milo's light.",
-  "about.slash.quote": "Every story needs two voices. His is the quiet one that holds the harbor.",
+  "about.slash.quote": "Every story needs two voices. His is the one that holds the harbor.",
   "about.slash.chip.voice": "Counter-voice",
-  "about.slash.chip.calm": "Quiet strength",
-  "about.slash.chip.watch": "Always watchful",
+  "about.slash.chip.calm": "Full of warmth",
+  "about.slash.chip.watch": "As guarded as Milo",
   "shop.heading": "Shop the Studio",
   "shop.sub": "Wear the aesthetic. Bring the harbor home.",
   "shop.shirts.title": "Shirts",
