@@ -1,0 +1,97 @@
+import { Music2, ExternalLink } from "lucide-react";
+import { useLanguage } from "@/i18n/LanguageContext";
+import SectionHeading from "./SectionHeading";
+import ButterflyMark from "./ButterflyMark";
+
+const TRACKS = [
+  { title: "Tu Dulce Vaiven", accent: "text-primary", note: "Spanish · English" },
+  { title: "Sweet Sway", accent: "text-pinky", note: "English" },
+  { title: "You Make Me Vulnerable", accent: "text-mint", note: "English" },
+  { title: "Tu Dulce Vaiven (Reimagined)", accent: "text-sky", note: "Spanish · English" },
+  { title: "Amai Yuragi", accent: "text-pinky", note: "Japanese" },
+];
+
+const PLATFORMS = ["Spotify", "Apple Music", "Amazon Music", "YouTube Music"];
+
+export default function MusicSection() {
+  const { t } = useLanguage();
+
+  return (
+    <section id="music" className="relative overflow-hidden py-20 sm:py-28">
+      <div className="pointer-events-none absolute inset-0">
+        <div className="absolute right-0 top-1/4 h-80 w-80 rounded-full bg-pinky/10 blur-[110px]" />
+        <div className="absolute -left-24 bottom-0 h-72 w-72 rounded-full bg-primary/10 blur-[110px]" />
+      </div>
+
+      <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
+        <SectionHeading heading={t("music.heading")} sub={t("music.sub")} accent="pink" />
+
+        <div className="grid gap-6 lg:grid-cols-5">
+          {/* Track list */}
+          <div className="lg:col-span-3">
+            <div className="overflow-hidden rounded-[2rem] border border-border bg-card">
+              <div className="border-b border-border/60 px-6 py-4">
+                <span className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+                  {t("music.track")}
+                </span>
+              </div>
+              <ul>
+                {TRACKS.map((track, i) => (
+                  <li
+                    key={track.title}
+                    className="group flex items-center gap-4 border-b border-border/40 px-6 py-4 transition-colors last:border-b-0 hover:bg-secondary/40"
+                  >
+                    <span className="font-display w-6 text-sm font-bold text-muted-foreground">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
+                    <span className="rounded-full bg-secondary/70 p-2 text-muted-foreground transition-colors group-hover:text-primary">
+                      <Music2 className="h-4 w-4" />
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      <div className={`font-semibold ${track.accent}`}>{track.title}</div>
+                      <div className="text-xs text-muted-foreground">{track.note}</div>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          {/* Platforms + Milo identity */}
+          <div className="flex flex-col gap-6 lg:col-span-2">
+            <div className="rounded-[2rem] border border-border bg-card p-6">
+              <h3 className="mb-4 text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+                {t("music.where")}
+              </h3>
+              <div className="flex flex-wrap gap-2">
+                {PLATFORMS.map((p) => (
+                  <a
+                    key={p}
+                    href="https://linktr.ee/MT3Studios"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-border bg-secondary/50 px-4 py-2 text-sm font-medium text-foreground transition-all hover:border-primary/50 hover:text-primary"
+                  >
+                    {p}
+                    <ExternalLink className="h-3 w-3 opacity-60" />
+                  </a>
+                ))}
+              </div>
+            </div>
+
+            <div className="relative flex-1 overflow-hidden rounded-[2rem] border border-primary/20 bg-gradient-to-br from-primary/10 via-card to-pinky/10 p-6">
+              <ButterflyMark className="absolute -right-6 -top-6 h-32 w-32 opacity-10" />
+              <div className="font-display text-2xl font-bold">
+                Milo <span className="text-gradient-cool">Yasumiko</span>
+              </div>
+              <div className="mt-1 text-sm text-muted-foreground">
+                {t("about.kanji")} — {t("about.meaning")}
+              </div>
+              <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{t("about.p1")}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

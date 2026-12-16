@@ -1,19 +1,32 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { LanguageProvider } from "@/i18n/LanguageContext";
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Showcase from "@/components/Showcase";
+import MusicSection from "@/components/MusicSection";
+import Services from "@/components/Services";
+import About from "@/components/About";
+import Merch from "@/components/Merch";
+import Connect from "@/components/Connect";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
 
-import { MadeWithDyad } from "@/components/made-with-dyad";
-
-const Index = () => {
+export default function Index() {
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">Welcome to Your Blank App</h1>
-        <p className="text-xl text-gray-600">
-          Start building your amazing project here!
-        </p>
+    <LanguageProvider>
+      <div className="min-h-screen bg-background text-foreground">
+        <Header />
+        <main>
+          <Hero />
+          <Showcase />
+          <MusicSection />
+          <Services />
+          <About />
+          <Merch />
+          <Connect />
+          <Contact />
+        </main>
+        <Footer />
       </div>
-      <MadeWithDyad />
-    </div>
+    </LanguageProvider>
   );
-};
-
-export default Index;
+}

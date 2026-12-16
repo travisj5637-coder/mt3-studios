@@ -28,6 +28,9 @@ export default {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
         },
+        mint: "hsl(var(--mint))",
+        pinky: "hsl(var(--pink))",
+        sky: "hsl(var(--blue))",
         secondary: {
           DEFAULT: "hsl(var(--secondary))",
           foreground: "hsl(var(--secondary-foreground))",
