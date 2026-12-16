@@ -7,7 +7,6 @@ import imagery2 from "@/assets/imagery-2.png";
 import imagery3 from "@/assets/imagery-3.png";
 import { cn } from "@/lib/utils";
 
-const IMAGERY_ARTS = [imagery1, imagery2, imagery3];
 
 type CardStyle = "cyan" | "pink" | "mint";
 
@@ -38,13 +37,13 @@ const CARD_CLASSES: Record<
 function ImageryArt() {
   const images = [imagery1, imagery2, imagery3];
   return (
-    <div className="flex h-full w-full items-center justify-center gap-1.5 bg-[#0b1220] p-1.5">
+    <div className="flex h-full w-full items-center justify-center bg-[#0b1220] p-2">
       {images.map((src) => (
         <img
           key={src}
           src={src}
           alt=""
-          className="h-full w-1/3 rounded-xl object-cover"
+          className="h-full w-auto object-contain"
         />
       ))}
     </div>
