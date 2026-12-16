@@ -71,7 +71,7 @@ const en: Dict = {
     "Original AI artwork — printed on canvas, posters, and gallery pieces through our shop partners. No commissions.",
   "services.music.title": "Music Production",
   "services.music.desc":
-    "Original songs and soundscapes, distributed worldwide on all major platforms.",
+    "Original songs and soundscapes, made with heart.",
   "services.animation.title": "Animation",
   "services.animation.desc":
     "Character-driven animation pieces — motion, mood, and story in cool tones.",
