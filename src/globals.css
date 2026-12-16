@@ -6,39 +6,39 @@
 
 @layer base {
   :root {
-    /* Solid grey-slate base, teal + deep blue accents */
-    --background: 220 8% 18%; /* #2A2C31 */
-    --foreground: 216 9% 84%; /* #C9CDD4, lifted from #7B818D for readability */
-    --slate: 216 9% 52%; /* #7B818D, for muted text & borders */
+    /* Solid grey base #A0A0A0, dark text, teal + deep blue accents */
+    --background: 0 0% 63%; /* #A0A0A0 */
+    --foreground: 220 10% 12%; /* near-black charcoal for readability */
+    --slate: 220 8% 30%; /* #7B818D family, for muted text */
 
-    --card: 220 8% 22%;
-    --card-foreground: 216 9% 92%;
+    --card: 0 0% 93%;
+    --card-foreground: 220 10% 12%;
 
-    --popover: 220 8% 20%;
-    --popover-foreground: 216 9% 92%;
+    --popover: 0 0% 91%;
+    --popover-foreground: 220 10% 12%;
 
     --primary: 172 91% 35%; /* #05AD98 */
-    --primary-foreground: 220 15% 8%;
+    --primary-foreground: 0 0% 98%;
 
-    --secondary: 220 8% 26%;
-    --secondary-foreground: 216 9% 92%;
+    --secondary: 0 0% 86%;
+    --secondary-foreground: 220 10% 12%;
 
-    --muted: 220 8% 24%;
-    --muted-foreground: 216 9% 62%;
+    --muted: 0 0% 82%;
+    --muted-foreground: 220 8% 26%;
 
     --accent: 172 91% 35%; /* #05AD98 */
-    --accent-foreground: 220 15% 8%;
+    --accent-foreground: 0 0% 98%;
 
-    --mint: 172 60% 45%;
+    --mint: 172 70% 26%;
     --pink: 172 91% 35%;
     --blue: 197 50% 30%; /* #245F73 */
-    --teal-pale: 172 65% 75%;
+    --teal-pale: 172 65% 35%;
 
-    --destructive: 0 72% 51%;
-    --destructive-foreground: 210 40% 98%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 98%;
 
-    --border: 216 8% 30%;
-    --input: 216 8% 28%;
+    --border: 0 0% 52%;
+    --input: 0 0% 50%;
     --ring: 172 91% 35%;
 
     --radius: 1.25rem;
@@ -115,7 +115,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: hsl(220 8% 12%);
+    background: hsl(0 0% 63%); /* #A0A0A0 veil matching the page background */
     animation: spotlight-fade 1.4s ease 0.6s forwards;
   }
 

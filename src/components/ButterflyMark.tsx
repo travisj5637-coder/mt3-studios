@@ -30,11 +30,11 @@ export default function ButterflyMark({ className = "h-8 w-8" }: { className?: s
         strokeLinecap="round"
       />
       {/* Body */}
-      <path d="M32 24v24" stroke="#C9CDD4" strokeWidth="3.5" strokeLinecap="round" />
+      <path d="M32 24v24" stroke="#2A2C31" strokeWidth="3.5" strokeLinecap="round" />
       {/* Antennae */}
       <path
         d="M32 24c-1.5-4-4.5-7-8-8M32 24c1.5-4 4.5-7 8-8"
-        stroke="#C9CDD4"
+        stroke="#2A2C31"
         strokeWidth="2.5"
         strokeLinecap="round"
       />
