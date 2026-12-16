@@ -17,6 +17,10 @@ export default function TheBeginning() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading heading={t("beginning.heading")} accent="mint" />
 
+        <p className="mx-auto mb-12 max-w-xl text-center font-display text-lg italic text-muted-foreground sm:text-xl">
+          “{t("beginning.light")}”
+        </p>
+
         <div className="flex flex-col items-center justify-center gap-6 sm:flex-row sm:items-start">
           {EMBED_SOURCES.map((src) => (
             <div
