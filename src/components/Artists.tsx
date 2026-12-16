@@ -87,7 +87,7 @@ export default function Artists() {
                   </div>
                   <span
                     className={cn(
-                      "absolute bottom-4 left-4 inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold backdrop-blur",
+                      "absolute bottom-4 left-4 inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold",
                       artist.ring,
                       artist.chip,
                       "bg-background/60",

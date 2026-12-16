@@ -8,7 +8,7 @@ export default function LanguageSwitcher({ className }: { className?: string }) 
   return (
     <div
       className={cn(
-        "inline-flex items-center gap-1 rounded-full border border-border bg-secondary/60 p-1 backdrop-blur",
+        "inline-flex items-center gap-1 rounded-full border border-border bg-secondary p-1",
         className,
       )}
       role="group"

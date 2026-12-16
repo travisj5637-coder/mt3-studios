@@ -89,7 +89,7 @@ export default function Hero() {
             {t("hero.tagline")}
           </div>
           <div className="mt-4 flex justify-center">
-            <span className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-foreground backdrop-blur-md sm:text-sm">
+            <span className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-4 py-1.5 text-xs font-semibold tracking-wide text-foreground sm:text-sm">
               <Sparkles className="h-3.5 w-3.5" />
               {t("hero.catalyst")}
             </span>
@@ -99,7 +99,7 @@ export default function Hero() {
           <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-6">
             <a
               href="#artists"
-              className="group inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-5 py-2.5 text-sm font-semibold text-foreground backdrop-blur-md transition-all hover:border-primary/60 hover:bg-primary/10 hover:shadow-[0_0_24px_-6px_rgba(5,173,152,0.5)]"
+              className="group inline-flex items-center gap-2 rounded-full border border-border bg-card px-5 py-2.5 text-sm font-semibold text-foreground transition-all hover:border-primary/60 hover:bg-primary/10 hover:shadow-[0_0_24px_-6px_rgba(5,173,152,0.5)]"
             >
               <Link2 className="h-3.5 w-3.5" />
               {t("hero.wave.milo")}
@@ -107,7 +107,7 @@ export default function Hero() {
             <span className="hidden text-muted-foreground sm:inline">·</span>
             <a
               href="#artists"
-              className="group inline-flex items-center gap-2 rounded-full border border-border bg-card/60 px-5 py-2.5 text-sm font-semibold text-foreground backdrop-blur-md transition-all hover:border-primary/60 hover:bg-primary/10 hover:shadow-[0_0_24px_-6px_rgba(5,173,152,0.5)]"
+              className="group inline-flex items-center gap-2 rounded-full border border-border bg-card px-5 py-2.5 text-sm font-semibold text-foreground transition-all hover:border-primary/60 hover:bg-primary/10 hover:shadow-[0_0_24px_-6px_rgba(5,173,152,0.5)]"
             >
               <Link2 className="h-3.5 w-3.5" />
               {t("hero.wave.slash")}
@@ -128,7 +128,7 @@ export default function Hero() {
             </a>
             <a
               href="#artists"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-border bg-card/60 px-8 py-3.5 text-base font-semibold text-foreground backdrop-blur-md transition-all duration-200 hover:border-primary/60 hover:bg-primary/10 hover:shadow-[0_0_32px_-6px_rgba(5,173,152,0.5)] sm:w-auto"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-border bg-card px-8 py-3.5 text-base font-semibold text-foreground transition-all duration-200 hover:border-primary/60 hover:bg-primary/10 hover:shadow-[0_0_32px_-6px_rgba(5,173,152,0.5)] sm:w-auto"
             >
               <Users className="h-4 w-4" />
               {t("hero.cta.artists")}
