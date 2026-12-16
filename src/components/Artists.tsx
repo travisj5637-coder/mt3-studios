@@ -1,4 +1,4 @@
-import { ExternalLink, Music2, Guitar } from "lucide-react";
+import { ExternalLink, Drama } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import SectionHeading from "./SectionHeading";
 import ButterflyMark from "./ButterflyMark";
@@ -17,7 +17,6 @@ export default function Artists() {
       desc: t("artists.milo.desc"),
       href: "#music",
       cta: t("artists.milo.visit"),
-      icon: Music2,
       accent: "text-primary",
       border: "hover:border-primary/60",
       glow: "hover:shadow-[0_0_48px_-12px_rgba(34,211,238,0.55)]",
@@ -37,7 +36,6 @@ export default function Artists() {
       desc: t("artists.slash.desc"),
       href: "https://linktr.ee/MT3Studios",
       cta: t("artists.slash.visit"),
-      icon: Guitar,
       accent: "text-pinky",
       border: "hover:border-pinky/60",
       glow: "hover:shadow-[0_0_48px_-12px_rgba(244,114,182,0.55)]",
@@ -64,7 +62,6 @@ export default function Artists() {
 
         <div className="grid gap-6 sm:grid-cols-2">
           {artists.map((artist) => {
-            const Icon = artist.icon;
             return (
               <div
                 key={artist.name}
@@ -86,7 +83,7 @@ export default function Artists() {
                       "bg-background/60",
                     )}
                   >
-                    <Icon className="h-3.5 w-3.5" />
+                    <Drama className="h-3.5 w-3.5" />
                     {artist.role}
                   </span>
                 </div>
