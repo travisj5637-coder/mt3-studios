@@ -35,15 +35,30 @@ function ImageryArt() {
     <svg viewBox="0 0 400 260" className="h-full w-full" aria-hidden="true">
       <defs>
         <linearGradient id="imgSky" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0%" stopColor="#0e7490" stopOpacity="0.5" />
-          <stop offset="100%" stopColor="#f472b6" stopOpacity="0.25" />
+          <stop offset="0%" stopColor="#164e63" stopOpacity="0.9" />
+          <stop offset="60%" stopColor="#701a3d" stopOpacity="0.55" />
+          <stop offset="100%" stopColor="#f472b6" stopOpacity="0.3" />
         </linearGradient>
+        <radialGradient id="imgAurora" cx="70%" cy="20%" r="60%">
+          <stop offset="0%" stopColor="#22d3ee" stopOpacity="0.35" />
+          <stop offset="100%" stopColor="#22d3ee" stopOpacity="0" />
+        </radialGradient>
       </defs>
       <rect width="400" height="260" fill="url(#imgSky)" />
+      <rect width="400" height="260" fill="url(#imgAurora)" />
+      {/* stars */}
+      <circle cx="60" cy="40" r="1.5" fill="#e2e8f0" opacity="0.8" />
+      <circle cx="150" cy="26" r="1" fill="#e2e8f0" opacity="0.6" />
+      <circle cx="250" cy="52" r="1.5" fill="#e2e8f0" opacity="0.7" />
+      <circle cx="356" cy="34" r="1" fill="#e2e8f0" opacity="0.6" />
+      {/* aurora ribbons */}
+      <path d="M0 70 C 100 40, 200 90, 400 50" stroke="#22d3ee" strokeWidth="2" fill="none" opacity="0.5" />
+      <path d="M0 90 C 120 60, 240 110, 400 74" stroke="#34d399" strokeWidth="1.5" fill="none" opacity="0.4" />
+      {/* layered mountains */}
       <path d="M0 200 L80 110 L140 170 L220 90 L300 180 L400 120 V260 H0 Z" fill="#1e293b" />
       <path d="M0 230 L110 160 L200 210 L310 150 L400 200 V260 H0 Z" fill="#0f172a" />
-      <circle cx="320" cy="60" r="26" fill="#22d3ee" opacity="0.8" />
-      <circle cx="320" cy="60" r="40" fill="#22d3ee" opacity="0.15" />
+      <circle cx="320" cy="60" r="24" fill="#22d3ee" opacity="0.85" />
+      <circle cx="320" cy="60" r="42" fill="#22d3ee" opacity="0.12" />
     </svg>
   );
 }
@@ -51,47 +66,74 @@ function ImageryArt() {
 function AnimationArt() {
   return (
     <svg viewBox="0 0 400 260" className="h-full w-full" aria-hidden="true">
-      <rect width="400" height="260" fill="#111827" />
-      <path d="M40 220 C 120 60, 280 60, 360 200" stroke="#22d3ee" strokeWidth="2.5" fill="none" opacity="0.9" />
-      <path d="M60 230 C 140 90, 270 90, 340 210" stroke="#f472b6" strokeWidth="2" fill="none" opacity="0.6" />
-      <path d="M20 210 C 110 40, 290 40, 380 190" stroke="#34d399" strokeWidth="1.5" fill="none" opacity="0.5" />
-      {/* silhouette figure */}
-      <g transform="translate(180 120)">
-        <circle cx="20" cy="0" r="14" fill="#e2e8f0" />
-        <path d="M20 14 C 8 40, 10 70, 20 96 M20 30 C 34 44, 40 60, 36 80 M20 30 C 6 44, 2 62, 6 78" stroke="#e2e8f0" strokeWidth="5" strokeLinecap="round" fill="none" />
+      <defs>
+        <radialGradient id="animGlow" cx="50%" cy="45%" r="70%">
+          <stop offset="0%" stopColor="#155e75" stopOpacity="0.7" />
+          <stop offset="100%" stopColor="#0b1220" />
+        </radialGradient>
+      </defs>
+      <rect width="400" height="260" fill="url(#animGlow)" />
+      {/* speed ribbons */}
+      <path d="M-20 200 C 100 60, 300 60, 420 180" stroke="#22d3ee" strokeWidth="2.5" fill="none" opacity="0.9" />
+      <path d="M-20 220 C 110 100, 290 100, 420 200" stroke="#f472b6" strokeWidth="2" fill="none" opacity="0.55" />
+      <path d="M-20 180 C 120 30, 280 30, 420 160" stroke="#34d399" strokeWidth="1.5" fill="none" opacity="0.45" />
+      {/* running silhouette */}
+      <g transform="translate(178 108)">
+        <circle cx="22" cy="0" r="13" fill="#e2e8f0" />
+        <path
+          d="M22 13 C 12 34, 12 58, 20 82 M22 28 C 34 38, 40 52, 38 68 M22 28 C 10 40, 4 54, 8 70"
+          stroke="#e2e8f0"
+          strokeWidth="5"
+          strokeLinecap="round"
+          fill="none"
+        />
       </g>
-      {/* motion trails */}
-      <circle cx="120" cy="96" r="4" fill="#f472b6" opacity="0.8" />
-      <circle cx="96" cy="120" r="3" fill="#22d3ee" opacity="0.7" />
-      <circle cx="290" cy="90" r="4" fill="#34d399" opacity="0.8" />
+      {/* motion particles trailing behind */}
+      <circle cx="130" cy="92" r="4" fill="#f472b6" opacity="0.85" />
+      <circle cx="104" cy="112" r="3" fill="#22d3ee" opacity="0.7" />
+      <circle cx="82" cy="128" r="2" fill="#34d399" opacity="0.6" />
+      <circle cx="290" cy="88" r="4" fill="#34d399" opacity="0.85" />
+      <circle cx="316" cy="102" r="2.5" fill="#22d3ee" opacity="0.6" />
     </svg>
   );
 }
 
 function MusicArt() {
-  const bars = [18, 42, 70, 96, 120, 96, 130, 110, 80, 100, 60, 88, 46, 70, 34];
+  const bars = [14, 34, 58, 84, 110, 128, 96, 132, 104, 72, 92, 52, 74, 38, 20];
   return (
     <svg viewBox="0 0 400 260" className="h-full w-full" aria-hidden="true">
-      <rect width="400" height="260" fill="#0b1220" />
+      <defs>
+        <radialGradient id="musicGlow" cx="50%" cy="50%" r="70%">
+          <stop offset="0%" stopColor="#0e7490" stopOpacity="0.35" />
+          <stop offset="100%" stopColor="#0b1220" />
+        </radialGradient>
+      </defs>
+      <rect width="400" height="260" fill="url(#musicGlow)" />
+      {/* equalizer bars with rounded caps, cycling cool tones */}
       {bars.map((h, i) => (
         <rect
           key={i}
-          x={28 + i * 24}
+          x={24 + i * 24}
           y={130 - h / 2}
-          width="10"
+          width="9"
           height={h}
-          rx="5"
+          rx="4.5"
           fill={i % 3 === 0 ? "#22d3ee" : i % 3 === 1 ? "#34d399" : "#f472b6"}
-          opacity={0.5 + (h / 130) * 0.5}
+          opacity={0.45 + (h / 132) * 0.55}
         />
       ))}
+      {/* flowing melody line through the bars */}
       <path
-        d="M20 130 Q 200 40, 380 130"
+        d="M16 130 C 90 70, 160 180, 240 110 S 360 90, 388 124"
         stroke="#e2e8f0"
         strokeWidth="1.5"
         fill="none"
-        opacity="0.25"
+        opacity="0.4"
       />
+      {/* butterfly dissolving into particles on the right */}
+      <circle cx="356" cy="60" r="3" fill="#22d3ee" opacity="0.8" />
+      <circle cx="370" cy="72" r="2" fill="#f472b6" opacity="0.6" />
+      <circle cx="344" cy="80" r="1.5" fill="#34d399" opacity="0.6" />
     </svg>
   );
 }
@@ -157,10 +199,12 @@ export default function Showcase() {
                   c.glow,
                 )}
               >
-                <div className="h-44 overflow-hidden border-b border-border/60">
+                <div className="relative h-44 overflow-hidden border-b border-border/60">
                   <div className="h-full w-full transition-transform duration-500 group-hover:scale-105">
                     {card.art}
                   </div>
+                  {/* subtle cool-tone veil that lifts on hover */}
+                  <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-background/50 via-transparent to-transparent opacity-80 transition-opacity duration-500 group-hover:opacity-30" />
                 </div>
                 <div className="flex flex-1 flex-col p-6">
                   <div className="mb-3 flex items-center gap-3">
