@@ -52,7 +52,7 @@ export default function Merch() {
             href="https://www.etsy.com/shop/MT3StudioMerch"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full bg-primary px-8 py-3.5 text-base font-semibold text-primary-foreground shadow-[0_0_32px_-8px_rgba(5,173,152,0.8)] transition-all duration-200 hover:brightness-110 hover:shadow-[0_0_44px_-6px_rgba(5,173,152,0.9)]"
+            className="glass-chip inline-flex items-center gap-2 rounded-full px-8 py-3.5 text-base font-bold text-foreground transition-all duration-200 hover:border-primary/60 hover:shadow-[0_0_32px_-6px_rgba(5,173,152,0.5)]"
           >
             {t("shop.visit")}
             <ArrowUpRight className="h-4 w-4" />
