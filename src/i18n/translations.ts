@@ -65,7 +65,7 @@ const en: Dict = {
   "services.sub": "Every project blends generative craft with human warmth.",
   "services.imagery.title": "Imagery & Prints",
   "services.imagery.desc":
-    "Original AI artwork, made by me and sold as canvas, posters, and gallery pieces — no commissions.",
+    "Original AI artwork, sold as canvas, posters, and gallery pieces — no commissions.",
   "services.music.title": "Music Production",
   "services.music.desc":
     "Original songs and soundscapes, distributed worldwide on all major platforms.",
@@ -183,7 +183,7 @@ const es: Dict = {
   "services.sub": "Cada proyecto mezcla el oficio generativo con calidez humana.",
   "services.imagery.title": "Imágenes y Estampas",
   "services.imagery.desc":
-    "Arte IA original, creado por mí y vendido en lienzo, pósteres y piezas de galería — sin encargos.",
+    "Arte IA original, vendido en lienzo, pósteres y piezas de galería — sin encargos.",
   "services.music.title": "Producción Musical",
   "services.music.desc":
     "Canciones y paisajes sonoros originales, distribuidos en todo el mundo.",
@@ -287,7 +287,7 @@ const ja: Dict = {
   "services.heading": "私たちの制作",
   "services.sub": "すべてのプロジェクトに、生成技術と人の温かみを。",
   "services.imagery.title": "イメージ＆プリント",
-  "services.imagery.desc": "私自身が制作したオリジナルのAIアート。キャンバス、ポスター、ギャラリー作品として販売（オーダー受注は行いません）。",
+  "services.imagery.desc": "オリジナルのAIアート。キャンバス、ポスター、ギャラリー作品として販売（オーダー受注は行いません）。",
   "services.music.title": "音楽制作",
   "services.music.desc": "オリジナルの楽曲とサウンドスケープを世界中に配信中。",
   "services.animation.title": "アニメーション",
