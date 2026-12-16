@@ -32,7 +32,7 @@ export default function Lyrics() {
       </header>
 
       <main className="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16">
-        <div className="mb-12 text-center">
+        <div className="mb-8 text-center">
           <span className="mb-4 inline-flex rounded-2xl border border-primary/30 bg-primary/10 p-3 text-primary">
             <FileText className="h-6 w-6" />
           </span>
@@ -44,6 +44,26 @@ export default function Lyrics() {
             Milo Yasumiko 安港子 · MT3 Studios
           </p>
         </div>
+
+        <nav className="mb-12 rounded-[2rem] border border-border bg-card p-5">
+          <div className="mb-3 text-center text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+            Jump to a song
+          </div>
+          <div className="flex flex-wrap items-center justify-center gap-2">
+            {ORDER.map((title) => {
+              const meta = TRACK_META[title] ?? { accent: "text-primary", note: "" };
+              return (
+                <a
+                  key={title}
+                  href={`#${title}`}
+                  className={`inline-flex items-center rounded-full border border-border bg-secondary/50 px-4 py-1.5 text-sm font-medium transition-all hover:border-primary/50 hover:text-foreground ${meta.accent}`}
+                >
+                  {title}
+                </a>
+              );
+            })}
+          </div>
+        </nav>
 
         <div className="space-y-8">
           {ORDER.map((title) => {

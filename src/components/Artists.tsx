@@ -17,6 +17,12 @@ export default function Artists() {
       desc: t("artists.milo.desc"),
       href: "#music",
       cta: t("artists.milo.visit"),
+      streams: [
+        { name: "Spotify", href: "https://open.spotify.com/artist/7JnzoaRCRWtVOp59Kca4iT" },
+        { name: "Apple Music", href: "https://music.apple.com/us/artist/milo-yasumiko/6840286541" },
+        { name: "Amazon Music", href: "https://www.amazon.com/music/player/artists/B0HT6FMFJ9/milo-yasumiko" },
+        { name: "iHeartRadio", href: "https://www.iheart.com/artist/milo-yasumiko-53391151/" },
+      ],
       accent: "text-primary",
       border: "hover:border-primary/60",
       glow: "hover:shadow-[0_0_48px_-12px_rgba(34,211,238,0.55)]",
@@ -36,6 +42,11 @@ export default function Artists() {
       desc: t("artists.slash.desc"),
       href: "https://linktr.ee/MT3Studios",
       cta: t("artists.slash.visit"),
+      streams: [
+        { name: "Apple Music", href: "https://music.apple.com/us/artist/slash-yasumiko/6840294247" },
+        { name: "Amazon Music", href: "https://music.amazon.it/artists/B0HT6SDNSQ/slash-yasumiko" },
+        { name: "iHeartRadio", href: "https://www.iheart.com/artist/slash-yasumiko-53391328/songs/my-little-streusel-451262712/" },
+      ],
       accent: "text-pinky",
       border: "hover:border-pinky/60",
       glow: "hover:shadow-[0_0_48px_-12px_rgba(244,114,182,0.55)]",
@@ -106,6 +117,20 @@ export default function Artists() {
                     {artist.cta}
                     <ExternalLink className="h-3.5 w-3.5" />
                   </a>
+                  <div className="mt-4 flex flex-wrap items-center justify-center gap-2">
+                    {artist.streams.map((s) => (
+                      <a
+                        key={s.name}
+                        href={s.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 rounded-full border border-border/60 bg-secondary/40 px-3 py-1 text-xs font-medium text-muted-foreground transition-all hover:border-primary/50 hover:text-foreground"
+                      >
+                        {s.name}
+                        <ExternalLink className="h-2.5 w-2.5 opacity-60" />
+                      </a>
+                    ))}
+                  </div>
                 </div>
               </div>
             );
