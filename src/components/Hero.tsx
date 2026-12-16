@@ -86,7 +86,7 @@ export default function Hero() {
             {t("hero.presents")}
           </div>
 
-          <h1 className="font-display text-2xl font-bold leading-tight tracking-wide text-white sm:text-3xl">
+          <h1 className="font-display text-5xl font-extrabold leading-tight tracking-wide text-white drop-shadow-[0_0_24px_rgba(34,211,238,0.45)] sm:text-7xl">
             {t("hero.title1")}
           </h1>
 
