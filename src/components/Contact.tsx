@@ -21,7 +21,7 @@ export default function Contact() {
       </div>
 
       <div className="relative mx-auto max-w-2xl px-4 sm:px-6">
-        <SectionHeading heading={t("contact.heading")} sub={t("contact.sub")} />
+        <SectionHeading heading={t("contact.heading")} />
 
         <form
           onSubmit={handleSubmit}
