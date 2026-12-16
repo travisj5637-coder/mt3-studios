@@ -3,8 +3,8 @@ import { ArrowUpRight, ImageIcon, Music, Film } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import SectionHeading from "./SectionHeading";
 import imagery1 from "@/assets/imagery-1.png";
-import imagery2 from "@/assets/imagery-2.png";
-import imagery3 from "@/assets/imagery-3.png";
+import imagery2 from "@/assets/imagery-2.jpg";
+import imagery3 from "@/assets/imagery-3.jpg";
 import { cn } from "@/lib/utils";
 
 
