@@ -129,4 +129,62 @@ Amor de niño
 Amor de verdad
 Tú y yo por siempre
 En la felicidad`,
+  "Sweet Sway": `My hands start shaking every time you walk by
+I lose my words and I don't even know why
+You got the brightness of an April sky
+Making me smile with that laugh in your eyes
+
+My heart is beating like a steady drum
+Painting the air in every color to come
+
+This love's a sweet, sweet sway
+Lifting me up, taking worry away
+One look from you and I'm flying high
+Right here with you, nothing's missing tonight
+
+Sweet sway, sweet sway
+Everything's right when you stay
+Sweet sway, sweet sway
+Floating with you in this sweet sway
+
+I write your name in my notebook page after page
+Picturing us breaking out of this cage
+You got a world full of laughter to give
+And right by your side is how I want to live
+
+Lost in your eyes without even trying
+Never wanna wake up from this feeling
+
+This love's a sweet, sweet sway
+Lifting me up, taking worry away
+One look from you and I'm flying high
+Right here with you, nothing's missing tonight
+
+Sweet sway, sweet sway
+Everything's right when you stay
+Sweet sway, sweet sway
+Floating with you in this sweet sway
+
+Evening falls, we share dinner and talk
+You sit on my couch like you own the whole clock
+Your easy vibe pulls the best out of me
+Makes me wonder why I was scared to just be
+When writing this song came straight out of you
+
+Whenever you laugh, the whole world slows down
+No room for fear, no heavy crown
+Under the clouds I just want you near
+This quiet caring won't disappear
+Just you and me in our own little space
+Nothing can pull us away from this place
+
+This love's a sweet, sweet sway
+Lifting me up, taking worry away
+One look from you and I'm flying high
+Right here with you, nothing's missing tonight
+
+A simple love
+A love that's true
+Just you and me
+And the warmth of you`,
 };
