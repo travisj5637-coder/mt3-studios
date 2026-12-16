@@ -1,6 +1,7 @@
 import { ArrowRight, Play, Users, Link2, Sparkles } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import heroDuo from "@/assets/hero-duo.png";
+import SmokeFire from "./SmokeFire";
 
 const STATS = [
   { value: "20+", key: "hero.stat.projects" },
@@ -72,8 +73,6 @@ export default function Hero() {
   return (
     <section id="top" className="relative overflow-hidden pb-20 pt-24 sm:pt-28">
 
-      <FlatlineWave />
-
       {/* Studio duo banner — blended into the grey background */}
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
         <div className="relative mx-auto max-w-4xl">
@@ -83,6 +82,12 @@ export default function Hero() {
             className="hero-fade w-full"
           />
         </div>
+      </div>
+
+      {/* Sound wave riding on a teal smoke/fire backdrop */}
+      <div className="relative">
+        <SmokeFire className="opacity-80" />
+        <FlatlineWave />
       </div>
 
       <div className="relative mx-auto mt-10 max-w-6xl px-4 sm:px-6">
