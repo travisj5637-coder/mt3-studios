@@ -3,36 +3,9 @@ import { useLanguage } from "@/i18n/LanguageContext";
 import SectionHeading from "./SectionHeading";
 import ButterflyMark from "./ButterflyMark";
 import miloPhoto from "@/assets/milo.png";
+import slashPhoto from "@/assets/slash.png";
 import { cn } from "@/lib/utils";
 
-function SlashPortrait() {
-  return (
-    <svg viewBox="0 0 200 200" className="h-full w-full" aria-hidden="true">
-      <defs>
-        <radialGradient id="slashBg" cx="50%" cy="35%" r="75%">
-          <stop offset="0%" stopColor="#9d174d" stopOpacity="0.5" />
-          <stop offset="100%" stopColor="#0b1220" />
-        </radialGradient>
-      </defs>
-      <rect width="200" height="200" fill="url(#slashBg)" />
-      <circle cx="100" cy="78" r="34" fill="#e2e8f0" opacity="0.9" />
-      {/* top hat silhouette */}
-      <rect x="76" y="18" width="48" height="30" rx="4" fill="#0f172a" />
-      <rect x="66" y="44" width="68" height="6" rx="3" fill="#0f172a" />
-      <path
-        d="M100 112 C 70 130, 62 165, 62 200 L 138 200 C 138 165, 130 130, 100 112 Z"
-        fill="#f472b6"
-        opacity="0.85"
-      />
-      <path d="M100 112 C 88 128, 86 150, 88 200 M100 112 C 112 128, 114 150, 112 200" stroke="#0b1220" strokeWidth="3" fill="none" opacity="0.4" />
-      {/* guitar accent */}
-      <circle cx="152" cy="52" r="12" fill="none" stroke="#f472b6" strokeWidth="2.5" opacity="0.9" />
-      <line x1="160" y1="44" x2="184" y2="20" stroke="#f472b6" strokeWidth="2.5" opacity="0.9" />
-      {/* sound waves */}
-      <path d="M24 60 a 10 10 0 0 1 0 20 M16 52 a 18 18 0 0 1 0 36" stroke="#22d3ee" strokeWidth="2" fill="none" opacity="0.5" />
-    </svg>
-  );
-}
 
 export default function Artists() {
   const { t } = useLanguage();
@@ -70,7 +43,13 @@ export default function Artists() {
       glow: "hover:shadow-[0_0_48px_-12px_rgba(244,114,182,0.55)]",
       ring: "border-pinky/30",
       chip: "bg-pinky/10 text-pinky",
-      portrait: <SlashPortrait />,
+      portrait: (
+        <img
+          src={slashPhoto}
+          alt="Slash Yasumiko"
+          className="h-full w-full object-cover object-[center_15%]"
+        />
+      ),
     },
   ];
 
