@@ -15,7 +15,7 @@ export default function Artists() {
       name: "Milo Yasumiko",
       role: t("artists.milo.role"),
       desc: t("artists.milo.desc"),
-      href: "#music",
+      href: "/artists/milo",
       cta: t("artists.milo.visit"),
       streams: [
         { name: "Spotify", href: "https://open.spotify.com/artist/7JnzoaRCRWtVOp59Kca4iT" },
@@ -40,7 +40,7 @@ export default function Artists() {
       name: "Slash Yasumiko",
       role: t("artists.slash.role"),
       desc: t("artists.slash.desc"),
-      href: "https://linktr.ee/MT3Studios",
+      href: "/artists/slash",
       cta: t("artists.slash.visit"),
       streams: [
         { name: "Apple Music", href: "https://music.apple.com/us/artist/slash-yasumiko/6840294247" },
@@ -106,7 +106,7 @@ export default function Artists() {
                   </p>
                   <a
                     href={artist.href}
-                    target={artist.href.startsWith("#") ? undefined : "_blank"}
+                    target={artist.href.startsWith("http") ? "_blank" : undefined}
                     rel="noopener noreferrer"
                     className={cn(
                       "mx-auto mt-5 inline-flex items-center gap-1.5 rounded-full border border-border bg-secondary/50 px-6 py-2.5 text-sm font-semibold transition-all hover:brightness-125",
