@@ -1,6 +1,7 @@
 import { Play } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import SectionHeading from "./SectionHeading";
+import SocialIcons from "./SocialIcons";
 
 const VIDEO_ID = "S2y7rA1FaXc";
 
@@ -15,6 +16,8 @@ export default function NewRelease() {
 
       <div className="relative mx-auto max-w-3xl px-4 sm:px-6">
         <SectionHeading heading={t("release.heading")} sub={t("release.sub")} accent="pink" />
+
+        <SocialIcons className="mb-10" />
 
         <div className="glow-ring overflow-hidden rounded-[2rem] bg-black shadow-2xl shadow-black/50">
           <div className="relative aspect-video w-full">
