@@ -87,17 +87,8 @@ export default function Hero() {
 
       <div className="relative mx-auto mt-10 max-w-6xl px-4 sm:px-6">
         <div className="mx-auto max-w-3xl text-center">
-          {/* small turquoise presents line */}
-          <div className="mb-3 text-xs font-semibold uppercase tracking-[0.4em] text-sky sm:text-sm">
-            {t("hero.presents")}
-          </div>
-
-          <h1 className="font-display text-5xl font-extrabold leading-tight tracking-wide text-foreground drop-shadow-[0_0_24px_rgba(5,173,152,0.35)] sm:text-7xl">
-            {t("hero.title1")}
-          </h1>
-
-          {/* small white tagline */}
-          <div className="mt-2 text-sm font-medium tracking-[0.25em] text-foreground/90 sm:text-base">
+          {/* tagline — the logo itself is rendered by the banner image above */}
+          <div className="text-sm font-medium tracking-[0.25em] text-foreground/90 sm:text-base">
             {t("hero.tagline")}
           </div>
           <div className="mt-4 flex justify-center">
