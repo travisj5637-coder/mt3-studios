@@ -1,5 +1,6 @@
 import { ArrowRight, Play, Users, Link2, Sparkles } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
+import heroDuo from "@/assets/hero-duo.png";
 
 const STATS = [
   { value: "20+", key: "hero.stat.projects" },
@@ -69,11 +70,22 @@ export default function Hero() {
   const { t } = useLanguage();
 
   return (
-    <section id="top" className="relative overflow-hidden pb-20 pt-32 sm:pt-40">
+    <section id="top" className="relative overflow-hidden pb-20 pt-24 sm:pt-28">
 
       <FlatlineWave />
 
+      {/* Studio duo banner — blended into the grey background */}
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
+        <div className="mx-auto max-w-4xl overflow-hidden rounded-[2.5rem] border border-border shadow-2xl shadow-black/25">
+          <img
+            src={heroDuo}
+            alt="Milo and Slash Yasumiko — M.T.3 Studios"
+            className="h-56 w-full object-cover object-top sm:h-80 lg:h-[26rem]"
+          />
+        </div>
+      </div>
+
+      <div className="relative mx-auto mt-10 max-w-6xl px-4 sm:px-6">
         <div className="mx-auto max-w-3xl text-center">
           {/* small turquoise presents line */}
           <div className="mb-3 text-xs font-semibold uppercase tracking-[0.4em] text-sky sm:text-sm">
