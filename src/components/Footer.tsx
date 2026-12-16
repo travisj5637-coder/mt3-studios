@@ -10,16 +10,16 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative overflow-hidden border-t border-border/60">
-      {/* Duo image blended into the grey background */}
+    <footer className="section-band relative overflow-hidden border-t border-border/60">
+      {/* Duo image blended into the footer band */}
       <img
         src={footerDuo}
         alt=""
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 mx-auto h-full w-full max-w-5xl object-cover opacity-[0.14]"
+        className="pointer-events-none absolute inset-x-0 bottom-0 mx-auto h-full w-full max-w-5xl object-cover opacity-[0.22]"
         style={{
-          maskImage: "linear-gradient(to top, black 0%, transparent 90%)",
-          WebkitMaskImage: "linear-gradient(to top, black 0%, transparent 90%)",
+          maskImage: "linear-gradient(to top, black 0%, transparent 95%)",
+          WebkitMaskImage: "linear-gradient(to top, black 0%, transparent 95%)",
         }}
       />
 
