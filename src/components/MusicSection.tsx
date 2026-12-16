@@ -59,8 +59,8 @@ const TRACKS: { title: string; accent: string; note: string; cover?: string }[] 
 
 const SPOTIFY_ARTIST_EMBED =
   "https://open.spotify.com/embed/artist/7JnzoaRCRWtVOp59Kca4iT?utm_source=generator&theme=0";
-const SPOTIFY_SLASH_TRACK_EMBED =
-  "https://open.spotify.com/embed/track/268rkVzp5YuJQTjyFsee3O?utm_source=generator&theme=0";
+const SPOTIFY_SLASH_ARTIST_EMBED =
+  "https://open.spotify.com/embed/artist/2Q6uFRQrypn6ugih6jHkki?utm_source=generator&theme=0";
 
 const PLATFORMS: { name: string; href: string }[] = [
   { name: "Spotify", href: "https://open.spotify.com/artist/7JnzoaRCRWtVOp59Kca4iT" },
@@ -103,10 +103,10 @@ export default function MusicSection() {
             <div className="mb-3 text-center text-base font-bold tracking-wide text-pinky sm:text-lg">
               {t("music.slash.label")}
             </div>
-            <div className="overflow-hidden rounded-[2rem] border border-border shadow-2xl shadow-black/40">
+            <div className="glass-surface overflow-hidden rounded-[2rem] shadow-2xl shadow-black/40">
               <iframe
                 title="Slash Yasumiko on Spotify"
-                src={SPOTIFY_SLASH_TRACK_EMBED}
+                src={SPOTIFY_SLASH_ARTIST_EMBED}
                 width="100%"
                 height="352"
                 style={{ border: 0 }}

@@ -43,6 +43,7 @@ export default function Artists() {
       href: "/artists/slash",
       cta: t("artists.slash.visit"),
       streams: [
+        { name: "Spotify", href: "https://open.spotify.com/artist/2Q6uFRQrypn6ugih6jHkki" },
         { name: "Apple Music", href: "https://music.apple.com/us/artist/slash-yasumiko/6840294247" },
         { name: "Amazon Music", href: "https://music.amazon.it/artists/B0HT6SDNSQ/slash-yasumiko" },
         { name: "iHeartRadio", href: "https://www.iheart.com/artist/slash-yasumiko-53391328/songs/my-little-streusel-451262712/" },
