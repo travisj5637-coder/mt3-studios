@@ -50,40 +50,6 @@ function ImageryArt() {
   );
 }
 
-function AnimationArt() {
-  return (
-    <svg viewBox="0 0 400 260" className="h-full w-full" aria-hidden="true">
-      <defs>
-        <radialGradient id="animGlow" cx="50%" cy="45%" r="70%">
-          <stop offset="0%" stopColor="#155e75" stopOpacity="0.7" />
-          <stop offset="100%" stopColor="#0b1220" />
-        </radialGradient>
-      </defs>
-      <rect width="400" height="260" fill="url(#animGlow)" />
-      {/* speed ribbons */}
-      <path d="M-20 200 C 100 60, 300 60, 420 180" stroke="#22d3ee" strokeWidth="2.5" fill="none" opacity="0.9" />
-      <path d="M-20 220 C 110 100, 290 100, 420 200" stroke="#f472b6" strokeWidth="2" fill="none" opacity="0.55" />
-      <path d="M-20 180 C 120 30, 280 30, 420 160" stroke="#34d399" strokeWidth="1.5" fill="none" opacity="0.45" />
-      {/* running silhouette */}
-      <g transform="translate(178 108)">
-        <circle cx="22" cy="0" r="13" fill="#e2e8f0" />
-        <path
-          d="M22 13 C 12 34, 12 58, 20 82 M22 28 C 34 38, 40 52, 38 68 M22 28 C 10 40, 4 54, 8 70"
-          stroke="#e2e8f0"
-          strokeWidth="5"
-          strokeLinecap="round"
-          fill="none"
-        />
-      </g>
-      {/* motion particles trailing behind */}
-      <circle cx="130" cy="92" r="4" fill="#f472b6" opacity="0.85" />
-      <circle cx="104" cy="112" r="3" fill="#22d3ee" opacity="0.7" />
-      <circle cx="82" cy="128" r="2" fill="#34d399" opacity="0.6" />
-      <circle cx="290" cy="88" r="4" fill="#34d399" opacity="0.85" />
-      <circle cx="316" cy="102" r="2.5" fill="#22d3ee" opacity="0.6" />
-    </svg>
-  );
-}
 
 function MusicArt() {
   const bars = [14, 34, 58, 84, 110, 128, 96, 132, 104, 72, 92, 52, 74, 38, 20];
@@ -151,7 +117,17 @@ export default function Showcase() {
       icon: <Film className="h-5 w-5" />,
       title: t("showcase.animation.title"),
       desc: t("showcase.animation.desc"),
-      art: <AnimationArt />,
+      art: (
+        <iframe
+          src="https://assets.pinterest.com/ext/embed.html?id=604537950029600823"
+          width="236"
+          height="525"
+          frameBorder="0"
+          scrolling="no"
+          title="Animation Pinterest board"
+          className="mx-auto h-full w-auto"
+        />
+      ),
       link: "https://linktr.ee/MT3Studios",
       linkLabel: t("showcase.view"),
     },
