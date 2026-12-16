@@ -1,6 +1,5 @@
 import { ArrowRight, Play, Users, Link2 } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
-import { LogoImage } from "./Logo";
 
 const STATS = [
   { value: "20+", key: "hero.stat.projects" },
@@ -82,32 +81,17 @@ export default function Hero() {
 
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mx-auto max-w-3xl text-center">
-          {/* chrome studio logo lockup with frame corners */}
-          <div className="relative mx-auto mb-5 w-fit px-8 py-3">
-            <span className="pointer-events-none absolute left-0 top-0 h-4 w-4 rounded-tl-lg border-l-2 border-t-2 border-primary/60" />
-            <span className="pointer-events-none absolute right-0 top-0 h-4 w-4 rounded-tr-lg border-r-2 border-t-2 border-mint/60" />
-            <span className="pointer-events-none absolute bottom-0 left-0 h-4 w-4 rounded-bl-lg border-b-2 border-l-2 border-pinky/60" />
-            <span className="pointer-events-none absolute bottom-0 right-0 h-4 w-4 rounded-br-lg border-b-2 border-r-2 border-sky/60" />
-            <LogoImage size="lg" />
-          </div>
-
           {/* small turquoise presents line */}
-          <div className="mb-4 text-xs font-semibold uppercase tracking-[0.4em] text-sky sm:text-sm">
+          <div className="mb-3 text-xs font-semibold uppercase tracking-[0.4em] text-sky sm:text-sm">
             {t("hero.presents")}
           </div>
 
-          <h1 className="font-display text-4xl font-bold leading-tight tracking-tight sm:text-6xl">
-            <span className="text-gradient-cool">{t("hero.title1")}</span>
-            <br />
-            {t("hero.title2")}
+          <h1 className="font-display text-2xl font-bold leading-tight tracking-wide text-white sm:text-3xl">
+            {t("hero.title1")}
           </h1>
 
-          <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
-            {t("hero.subtitle")}
-          </p>
-
           {/* artist names over the wave */}
-          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-6">
+          <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-6">
             <a
               href="#artists"
               className="group inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/10 px-5 py-2.5 text-sm font-semibold text-primary backdrop-blur transition-all hover:border-primary/70 hover:shadow-[0_0_24px_-6px_rgba(34,211,238,0.7)]"
