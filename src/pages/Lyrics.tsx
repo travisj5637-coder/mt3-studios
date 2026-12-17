@@ -1,14 +1,19 @@
 import { ArrowLeft, FileText, Music2 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { LYRICS } from "@/data/lyrics";
+import coverTuDulceVaiven from "@/assets/cover-tu-dulce-vaiven.jpg";
+import coverTuDulceVaivenReimagined from "@/assets/cover-tu-dulce-vaiven-reimagined.jpg";
+import coverSweetSway from "@/assets/cover-sweet-sway.jpg";
+import coverAmaiYuragi from "@/assets/cover-amai-yuragi.jpg";
+import coverMyLittleStreusel from "@/assets/cover-my-little-streusel.jpg";
 
-const TRACK_META: Record<string, { accent: string; note: string }> = {
-  "Tu Dulce Vaivén": { accent: "text-primary", note: "Spanish · English" },
-  "Sweet Sway": { accent: "text-pinky", note: "English" },
+const TRACK_META: Record<string, { accent: string; note: string; cover?: string }> = {
+  "Tu Dulce Vaivén": { accent: "text-primary", note: "Spanish · English", cover: coverTuDulceVaiven },
+  "Sweet Sway": { accent: "text-pinky", note: "English", cover: coverSweetSway },
   "You Make Me Vulnerable": { accent: "text-mint", note: "English" },
-  "Tu Dulce Vaivén (Reimagined)": { accent: "text-sky", note: "Spanish · English" },
-  "Amai Yuragi": { accent: "text-pinky", note: "Japanese" },
-  "My Little Streusel": { accent: "text-mint", note: "Slash Yasumiko" },
+  "Tu Dulce Vaivén (Reimagined)": { accent: "text-sky", note: "Spanish · English", cover: coverTuDulceVaivenReimagined },
+  "Amai Yuragi": { accent: "text-pinky", note: "Japanese", cover: coverAmaiYuragi },
+  "My Little Streusel": { accent: "text-mint", note: "Slash Yasumiko", cover: coverMyLittleStreusel },
 };
 
 const ORDER = Object.keys(LYRICS);
@@ -56,8 +61,15 @@ export default function Lyrics() {
                 <a
                   key={title}
                   href={`#${title}`}
-                  className={`inline-flex items-center rounded-full border border-border bg-secondary/50 px-4 py-1.5 text-sm font-medium transition-all hover:border-primary/50 hover:text-foreground ${meta.accent}`}
+                  className={`inline-flex items-center gap-2 rounded-full border border-border bg-secondary/50 px-4 py-1.5 text-sm font-medium transition-all hover:border-primary/50 hover:text-foreground ${meta.accent}`}
                 >
+                  {meta.cover && (
+                    <img
+                      src={meta.cover}
+                      alt=""
+                      className="h-5 w-5 rounded-md border border-border/60 object-cover"
+                    />
+                  )}
                   {title}
                 </a>
               );
@@ -75,9 +87,17 @@ export default function Lyrics() {
                 className="glass-surface overflow-hidden rounded-[2rem]"
               >
                 <div className="flex items-center gap-3 border-b border-border/60 px-6 py-4">
-                  <span className="rounded-full bg-secondary/70 p-2 text-muted-foreground">
-                    <Music2 className="h-4 w-4" />
-                  </span>
+                  {meta.cover ? (
+                    <img
+                      src={meta.cover}
+                      alt={`${title} album cover`}
+                      className="h-10 w-10 rounded-lg border border-border/60 object-cover shadow-lg"
+                    />
+                  ) : (
+                    <span className="rounded-full bg-secondary/70 p-2 text-muted-foreground">
+                      <Music2 className="h-4 w-4" />
+                    </span>
+                  )}
                   <div className="min-w-0 flex-1">
                     <h2 className={`font-display text-lg font-bold ${meta.accent}`}>{title}</h2>
                     {meta.note && (
