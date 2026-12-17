@@ -4,6 +4,7 @@ import { Menu, X, ShoppingBag, Sparkles, FileText } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import LanguageSwitcher from "./LanguageSwitcher";
 import Logo from "./Logo";
+import { openExternal } from "@/utils/openExternal";
 import { cn } from "@/lib/utils";
 
 const LINKS = [
@@ -68,6 +69,10 @@ export default function Header() {
             href="https://www.etsy.com/shop/MT3StudioMerch"
             target="_blank"
             rel="noopener noreferrer"
+            onClick={(e) => {
+              e.preventDefault();
+              openExternal("https://www.etsy.com/shop/MT3StudioMerch");
+            }}
             className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground shadow-[0_0_24px_-6px_rgba(5,173,152,0.8)] transition-all duration-200 hover:shadow-[0_0_32px_-4px_rgba(5,173,152,0.9)] hover:brightness-110"
           >
             <ShoppingBag className="h-4 w-4" />

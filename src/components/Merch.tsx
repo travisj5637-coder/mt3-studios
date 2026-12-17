@@ -2,6 +2,7 @@ import { Shirt, Frame, StickyNote, Coffee, ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import SectionHeading from "./SectionHeading";
 import { ButterflyCluster } from "./Atmosphere";
+import { openExternal } from "@/utils/openExternal";
 import { cn } from "@/lib/utils";
 
 const PRODUCT_STYLES = [
@@ -52,6 +53,10 @@ export default function Merch() {
             href="https://www.etsy.com/shop/MT3StudioMerch"
             target="_blank"
             rel="noopener noreferrer"
+            onClick={(e) => {
+              e.preventDefault();
+              openExternal("https://www.etsy.com/shop/MT3StudioMerch");
+            }}
             className="glass-chip inline-flex items-center gap-2 rounded-full px-8 py-3.5 text-base font-bold text-foreground transition-all duration-200 hover:border-primary/60 hover:shadow-[0_0_32px_-6px_rgba(5,173,152,0.5)]"
           >
             {t("shop.visit")}
