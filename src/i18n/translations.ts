@@ -11,7 +11,7 @@ type Dict = Record<string, string>;
 const en: Dict = {
   "nav.work": "Work",
   "nav.music": "Music",
-  "nav.services": "Services",
+  "nav.services": "Our Work",
   "nav.about": "About",
   "nav.shop": "Shop",
   "nav.contact": "Contact",
@@ -133,7 +133,7 @@ const en: Dict = {
 const es: Dict = {
   "nav.work": "Trabajo",
   "nav.music": "Música",
-  "nav.services": "Servicios",
+  "nav.services": "Nuestro Trabajo",
   "nav.about": "Nosotros",
   "nav.shop": "Tienda",
   "nav.contact": "Contacto",
@@ -241,7 +241,7 @@ const es: Dict = {
 const ja: Dict = {
   "nav.work": "作品",
   "nav.music": "音楽",
-  "nav.services": "サービス",
+  "nav.services": "作品",
   "nav.about": "私について",
   "nav.shop": "ショップ",
   "nav.contact": "お問い合わせ",
