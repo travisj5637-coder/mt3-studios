@@ -76,7 +76,7 @@ export default function MusicSection() {
   const [openLyrics, setOpenLyrics] = useState<string | null>(null);
 
   return (
-    <section className="section-band relative overflow-hidden py-20 sm:py-28">
+    <section id="music" className="section-band relative overflow-hidden py-20 sm:py-28">
 
       <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
         <SectionHeading heading={t("music.heading")} sub={t("music.sub")} accent="pink" />

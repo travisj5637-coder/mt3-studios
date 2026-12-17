@@ -9,7 +9,7 @@ import { cn } from "@/lib/utils";
 const ETSY_SHOP = "https://www.etsy.com/shop/MT3StudioMerch";
 
 const LINKS: { href: string; key: string; external?: boolean }[] = [
-  { href: "#work", key: "nav.work" },
+  { href: "#artists", key: "nav.work" },
   { href: "#music", key: "nav.music" },
   { href: "#beginning", key: "nav.beginning" },
   { href: "#services", key: "nav.services" },
