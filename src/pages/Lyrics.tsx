@@ -4,13 +4,14 @@ import { LYRICS } from "@/data/lyrics";
 import coverTuDulceVaiven from "@/assets/cover-tu-dulce-vaiven.jpg";
 import coverTuDulceVaivenReimagined from "@/assets/cover-tu-dulce-vaiven-reimagined.jpg";
 import coverSweetSway from "@/assets/cover-sweet-sway.jpg";
+import coverYouMakeMeVulnerable from "@/assets/cover-you-make-me-vulnerable.png";
 import coverAmaiYuragi from "@/assets/cover-amai-yuragi.jpg";
 import coverMyLittleStreusel from "@/assets/cover-my-little-streusel.jpg";
 
 const TRACK_META: Record<string, { accent: string; note: string; cover?: string }> = {
   "Tu Dulce Vaivén": { accent: "text-primary", note: "Spanish · English", cover: coverTuDulceVaiven },
   "Sweet Sway": { accent: "text-pinky", note: "English", cover: coverSweetSway },
-  "You Make Me Vulnerable": { accent: "text-mint", note: "English" },
+  "You Make Me Vulnerable": { accent: "text-mint", note: "English", cover: coverYouMakeMeVulnerable },
   "Tu Dulce Vaivén (Reimagined)": { accent: "text-sky", note: "Spanish · English", cover: coverTuDulceVaivenReimagined },
   "Amai Yuragi": { accent: "text-pinky", note: "Japanese", cover: coverAmaiYuragi },
   "My Little Streusel": { accent: "text-mint", note: "Slash Yasumiko", cover: coverMyLittleStreusel },
