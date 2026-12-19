@@ -16,7 +16,7 @@ export default function Contact() {
     const message = String(data.get("message") ?? "");
     const subject = encodeURIComponent(`MT3 Studios contact from ${name}`);
     const body = encodeURIComponent(`${message}\n\n— ${name}\n${email}`);
-    window.location.href = `mailto:travisj5637@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:hello@mt3studios.com?subject=${subject}&body=${body}`;
     setSent(true);
     form.reset();
     setTimeout(() => setSent(false), 6000);
